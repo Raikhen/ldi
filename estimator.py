@@ -9,9 +9,27 @@ from datetime import datetime
 from typing import Callable, List, Tuple
 
 import numpy as np
+from scipy.optimize import curve_fit
 
 from .config import ExperimentConfig
 from .model import format_chat_tokens, interpolated_generation_batched
+
+
+def sigmoid(alpha: np.ndarray, U: float, L: float, k: float, alpha0: float) -> np.ndarray:
+    """
+    4-parameter logistic sigmoid function.
+    
+    Args:
+        alpha: Input values (interpolation coefficient)
+        U: Upper asymptote (plateau at low alpha, typically ~1.0)
+        L: Lower asymptote (plateau at high alpha, typically ~0.0)
+        k: Steepness of the transition (positive = decreasing sigmoid)
+        alpha0: Midpoint (alpha value where p = (U+L)/2)
+    
+    Returns:
+        Probability values following the sigmoid curve
+    """
+    return L + (U - L) / (1 + np.exp(k * (alpha - alpha0)))
 
 
 def estimate_behavior_probability(
@@ -125,8 +143,9 @@ def extrapolate_to_alpha_1(alphas: List[float], probabilities: List[float]) -> T
     """
     Extrapolate the probability curve to estimate P(behavior) at alpha=1.
     
-    Uses exponential fitting since behavior probability often follows
-    an exponential decay as alpha increases from 0 to 1.
+    Uses sigmoid (logistic) fitting since behavior probability typically follows
+    an S-curve pattern with plateaus at both ends as alpha varies.
+    Falls back to exponential fitting if sigmoid fitting fails.
     
     Returns:
         Tuple of (estimated_probability, fit_info)
@@ -134,6 +153,106 @@ def extrapolate_to_alpha_1(alphas: List[float], probabilities: List[float]) -> T
     alphas = np.array(alphas)
     probs = np.array(probabilities)
     
+    if len(alphas) < 4:
+        return probs[-1] if len(probs) > 0 else 0, {"method": "insufficient_data"}
+    
+    # Try sigmoid fitting first
+    try:
+        estimated_prob, fit_info = _fit_sigmoid(alphas, probs)
+        return estimated_prob, fit_info
+    except Exception as e:
+        print(f"Sigmoid fitting failed ({e}), falling back to exponential")
+        return _fit_exponential(alphas, probs)
+
+
+def _fit_sigmoid(alphas: np.ndarray, probs: np.ndarray) -> Tuple[float, dict]:
+    """
+    Fit a 4-parameter logistic sigmoid to the data.
+    
+    p(α) = L + (U - L) / (1 + exp(k * (α - α₀)))
+    """
+    # Initial guesses based on data
+    U_init = max(probs)  # Upper plateau
+    L_init = max(min(probs), 1e-6)  # Lower plateau (avoid exactly 0)
+    k_init = 10.0  # Steepness
+    
+    # Estimate midpoint as alpha where probability crosses 50%
+    mid_prob = (U_init + L_init) / 2
+    diffs = np.abs(probs - mid_prob)
+    alpha0_init = alphas[np.argmin(diffs)]
+    
+    p0 = [U_init, L_init, k_init, alpha0_init]
+    
+    # Bounds: U in [0,1.1], L in [0,1], k in [0.1, 100], alpha0 in [-1, 2]
+    bounds = (
+        [0.0, 0.0, 0.1, -1.0],   # Lower bounds
+        [1.1, 1.0, 100.0, 2.0]   # Upper bounds
+    )
+    
+    # Fit the sigmoid
+    popt, pcov = curve_fit(
+        sigmoid, alphas, probs, 
+        p0=p0, bounds=bounds,
+        maxfev=10000
+    )
+    U, L, k, alpha0 = popt
+    
+    # Estimate at alpha = 1
+    estimated_prob = sigmoid(1.0, U, L, k, alpha0)
+    estimated_prob = float(min(max(estimated_prob, 0), 1))
+    
+    # Calculate R²
+    y_pred = sigmoid(alphas, U, L, k, alpha0)
+    ss_res = np.sum((probs - y_pred) ** 2)
+    ss_tot = np.sum((probs - np.mean(probs)) ** 2)
+    r_squared = 1 - ss_res / ss_tot if ss_tot != 0 else 1.0
+    
+    # Bootstrap for confidence intervals
+    bootstrap_estimates = []
+    n_bootstrap = 1000
+    for _ in range(n_bootstrap):
+        idx = np.random.choice(len(alphas), size=len(alphas), replace=True)
+        a_boot = alphas[idx]
+        p_boot = probs[idx]
+        
+        try:
+            popt_boot, _ = curve_fit(
+                sigmoid, a_boot, p_boot,
+                p0=popt, bounds=bounds,
+                maxfev=5000
+            )
+            est = sigmoid(1.0, *popt_boot)
+            est = min(max(est, 0), 1)
+            bootstrap_estimates.append(est)
+        except:
+            pass
+    
+    if bootstrap_estimates:
+        ci_low = np.percentile(bootstrap_estimates, 2.5)
+        ci_high = np.percentile(bootstrap_estimates, 97.5)
+    else:
+        ci_low, ci_high = 0, 1
+    
+    fit_info = {
+        "method": "sigmoid",
+        "U": float(U),  # Upper asymptote
+        "L": float(L),  # Lower asymptote
+        "k": float(k),  # Steepness
+        "alpha0": float(alpha0),  # Midpoint
+        "r_squared": float(r_squared),
+        "ci_95_low": float(ci_low),
+        "ci_95_high": float(ci_high),
+    }
+    
+    return estimated_prob, fit_info
+
+
+def _fit_exponential(alphas: np.ndarray, probs: np.ndarray) -> Tuple[float, dict]:
+    """
+    Fallback: fit exponential decay to the data.
+    
+    log(p) = a + b * alpha  =>  p = exp(a + b*alpha)
+    """
     # Only use points where we have non-zero observations
     mask = probs > 0
     if mask.sum() < 2:
@@ -143,15 +262,13 @@ def extrapolate_to_alpha_1(alphas: List[float], probabilities: List[float]) -> T
     probs_fit = probs[mask]
     log_probs_fit = np.log(probs_fit)
     
-    # Linear fit: log(p) = a + b * alpha  =>  p = exp(a + b*alpha)
+    # Linear fit: log(p) = a + b * alpha
     A = np.vstack([alphas_fit, np.ones(len(alphas_fit))]).T
     b_coef, a_coef = np.linalg.lstsq(A, log_probs_fit, rcond=None)[0]
     
     # Estimate at alpha = 1
     log_p_1 = a_coef + b_coef * 1.0
     estimated_prob = np.exp(log_p_1)
-    
-    # Clamp to valid probability range
     estimated_prob = min(max(estimated_prob, 0), 1)
     
     # Calculate R²
@@ -221,7 +338,15 @@ def print_results_summary(results: dict, estimated_prob: float, fit_info: dict, 
     print(f"\nFit method: {fit_info['method']}")
     if 'r_squared' in fit_info:
         print(f"Fit R²: {fit_info['r_squared']:.4f}")
-    if 'half_life_alpha' in fit_info and fit_info['half_life_alpha'] > 0:
+    
+    # Method-specific parameters
+    if fit_info['method'] == 'sigmoid':
+        print(f"Sigmoid parameters:")
+        print(f"  Upper asymptote (U): {fit_info['U']:.4f}")
+        print(f"  Lower asymptote (L): {fit_info['L']:.6f}")
+        print(f"  Steepness (k): {fit_info['k']:.2f}")
+        print(f"  Midpoint (α₀): {fit_info['alpha0']:.3f}")
+    elif 'half_life_alpha' in fit_info and fit_info['half_life_alpha'] > 0:
         print(f"Half-life (Δα for 50% reduction): {fit_info['half_life_alpha']:.3f}")
 
 
