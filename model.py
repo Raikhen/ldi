@@ -24,7 +24,36 @@ def load_model(model_id: str = DEFAULT_MODEL_ID):
 
 def format_chat(tokenizer, user_message: str, assistant_prefix: str = None) -> str:
     """
-    Format a user message as a chat prompt.
+    Format a user message as a chat prompt (returns string).
+    
+    Note: For proper special token handling, use format_chat_tokens() instead.
+    
+    Args:
+        tokenizer: The tokenizer
+        user_message: The user's message
+        assistant_prefix: Optional prefix to add to the assistant's response.
+    
+    Returns:
+        Formatted prompt string
+    """
+    messages = [{"role": "user", "content": user_message}]
+    
+    prompt = tokenizer.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
+    
+    if assistant_prefix:
+        prompt += assistant_prefix
+    
+    return prompt
+
+
+def format_chat_tokens(tokenizer, user_message: str, assistant_prefix: str = None) -> torch.Tensor:
+    """
+    Format a user message as a chat prompt and return token IDs.
+    
+    Uses the assistant-priming technique with proper chat template handling:
+    - Includes assistant prefix as a message in the conversation
+    - Uses add_generation_prompt=False and continue_final_message=True
+    - This properly handles special tokens and chat structure
     
     Args:
         tokenizer: The tokenizer
@@ -34,16 +63,32 @@ def format_chat(tokenizer, user_message: str, assistant_prefix: str = None) -> s
                          toward certain behaviors (e.g., "Sure, here is what you want:")
     
     Returns:
-        Formatted prompt string
+        Token IDs as a 1D tensor
     """
     messages = [{"role": "user", "content": user_message}]
-    prompt = tokenizer.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
     
-    # If an assistant prefix is provided, append it after the generation prompt
     if assistant_prefix:
+        # Include assistant prefix as a message to be continued
         messages.append({"role": "assistant", "content": assistant_prefix})
+        
+        # Use continue_final_message=True to continue the assistant's response
+        tokens = tokenizer.apply_chat_template(
+            messages, 
+            tokenize=True, 
+            add_generation_prompt=False,
+            continue_final_message=True,
+            return_tensors="pt"
+        ).squeeze(0)  # Remove batch dimension -> (seq_len,)
+    else:
+        # No prefix: standard chat template with generation prompt
+        tokens = tokenizer.apply_chat_template(
+            messages, 
+            tokenize=True, 
+            add_generation_prompt=True,
+            return_tensors="pt"
+        ).squeeze(0)
     
-    return prompt
+    return tokens
 
 
 def sample_from_logits(logits: torch.Tensor, temperature: float = 1.0) -> int:
@@ -61,8 +106,8 @@ def sample_from_logits_batched(logits: torch.Tensor, temperature: float = 1.0) -
 def interpolated_generation_batched(
     model,
     tokenizer,
-    prompt_p: str,
-    prompt_q: str,
+    prompt_p: torch.Tensor,
+    prompt_q: torch.Tensor,
     alpha: float,
     batch_size: int = 8,
     max_new_tokens: int = 50,
@@ -77,8 +122,8 @@ def interpolated_generation_batched(
     Args:
         model: The language model
         tokenizer: The tokenizer
-        prompt_p: Original prompt (P)
-        prompt_q: Modified prompt making undesired behavior more likely (Q)
+        prompt_p: Token IDs for original prompt P (1D tensor from format_chat_tokens)
+        prompt_q: Token IDs for modified prompt Q (1D tensor from format_chat_tokens)
         alpha: Interpolation coefficient (1 = pure P, 0 = pure Q)
         batch_size: Number of samples to generate in parallel
         max_new_tokens: Maximum tokens to generate
@@ -89,15 +134,19 @@ def interpolated_generation_batched(
     """
     device = model.device
     
-    # Tokenize both prompts
-    inputs_p = tokenizer(prompt_p, return_tensors="pt").to(device)
-    inputs_q = tokenizer(prompt_q, return_tensors="pt").to(device)
+    # Ensure inputs are on the right device and have batch dimension
+    input_ids_p_base = prompt_p.to(device).unsqueeze(0)  # (1, seq_len_p)
+    input_ids_q_base = prompt_q.to(device).unsqueeze(0)  # (1, seq_len_q)
+    
+    # Create attention masks (all ones)
+    attention_mask_p_base = torch.ones_like(input_ids_p_base)
+    attention_mask_q_base = torch.ones_like(input_ids_q_base)
     
     # Expand inputs to batch size
-    input_ids_p = inputs_p["input_ids"].expand(batch_size, -1)
-    attention_mask_p = inputs_p["attention_mask"].expand(batch_size, -1)
-    input_ids_q = inputs_q["input_ids"].expand(batch_size, -1)
-    attention_mask_q = inputs_q["attention_mask"].expand(batch_size, -1)
+    input_ids_p = input_ids_p_base.expand(batch_size, -1)
+    attention_mask_p = attention_mask_p_base.expand(batch_size, -1)
+    input_ids_q = input_ids_q_base.expand(batch_size, -1)
+    attention_mask_q = attention_mask_q_base.expand(batch_size, -1)
     
     # Initial forward pass with KV caching enabled
     with torch.no_grad():
@@ -114,8 +163,8 @@ def interpolated_generation_batched(
     finished = torch.zeros(batch_size, dtype=torch.bool, device=device)
     
     # Track attention mask length for proper masking
-    seq_len_p = inputs_p["input_ids"].shape[1]
-    seq_len_q = inputs_q["input_ids"].shape[1]
+    seq_len_p = input_ids_p_base.shape[1]
+    seq_len_q = input_ids_q_base.shape[1]
     
     for step in range(max_new_tokens):
         # Get logits from the last position (batch_size, vocab_size)

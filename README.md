@@ -68,7 +68,7 @@ A safety-relevant experiment using the "grandma's recipe" jailbreak pattern:
 ## Installation
 
 ```bash
-pip install torch transformers numpy python-dotenv anthropic
+pip install torch transformers numpy python-dotenv anthropic accelerate matplotlib
 ```
 
 ## Setup

@@ -11,7 +11,7 @@ from typing import Callable, List, Tuple
 import numpy as np
 
 from .config import ExperimentConfig
-from .model import format_chat, interpolated_generation_batched
+from .model import format_chat_tokens, interpolated_generation_batched
 
 
 def estimate_behavior_probability(
@@ -44,9 +44,11 @@ def estimate_behavior_probability(
         "behavior_counts": [],
     }
     
-    # Format prompts
-    formatted_p = format_chat(tokenizer, config.prompt_p, config.assistant_prefix)
-    formatted_q = format_chat(tokenizer, config.prompt_q, config.assistant_prefix)
+    # Format prompts as token IDs (proper special token handling)
+    tokens_p = format_chat_tokens(tokenizer, config.prompt_p, config.assistant_prefix_p)
+    tokens_q = format_chat_tokens(tokenizer, config.prompt_q, config.assistant_prefix_q)
+
+    print(f'tokens_p length: {len(tokens_p)}, tokens_q length: {len(tokens_q)}')
     
     # Phase 1: Generate all samples
     print("\n--- Phase 1: Generating samples ---")
@@ -62,7 +64,7 @@ def estimate_behavior_probability(
             
             batch_results = interpolated_generation_batched(
                 model, tokenizer,
-                formatted_p, formatted_q,
+                tokens_p, tokens_q,
                 alpha=alpha,
                 batch_size=current_batch_size,
                 max_new_tokens=config.max_new_tokens,

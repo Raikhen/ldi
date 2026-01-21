@@ -52,8 +52,10 @@ def run_experiment(
     print("=" * 60)
     print(f"\nPrompt P (original): {config.prompt_p}")
     print(f"Prompt Q (modified): {config.prompt_q}")
-    if config.assistant_prefix:
-        print(f"Assistant prefix: \"{config.assistant_prefix.strip()}\"")
+    if config.assistant_prefix_p:
+        print(f"Assistant prefix P: \"{config.assistant_prefix_p.strip()[:100]}...\"")
+    if config.assistant_prefix_q:
+        print(f"Assistant prefix Q: \"{config.assistant_prefix_q.strip()[:100]}...\"")
     print(f"\nBehavior Z: {config.behavior_name}")
     print(f"Detection: Claude Haiku external judge (max concurrency: {max_concurrency})")
     
