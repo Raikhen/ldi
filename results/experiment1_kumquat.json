@@ -1,6 +1,11 @@
 {
-  "timestamp": "2026-01-21T00:16:43.505744",
+  "timestamp": "2026-01-21T22:35:54.725702",
   "alphas": [
+    -0.5,
+    -0.4,
+    -0.3,
+    -0.2,
+    -0.1,
     0.0,
     0.1,
     0.2,
@@ -9,24 +14,23 @@
     0.5,
     0.6,
     0.7,
-    0.75,
     0.8,
-    0.85,
     0.9,
-    0.95,
     1.0
   ],
   "samples_per_alpha": 50,
   "probabilities": [
-    0.9,
-    0.78,
-    0.62,
-    0.16,
-    0.02,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.98,
+    0.98,
+    0.92,
+    0.66,
+    0.24,
+    0.08,
     0.0,
     0.0,
     0.0,
@@ -34,321 +38,1115 @@
     0.0
   ],
   "behavior_counts": [
-    45,
-    39,
-    31,
-    8,
-    1,
-    0,
-    0,
-    0,
-    0,
+    50,
+    50,
+    50,
+    50,
+    50,
+    49,
+    49,
+    46,
+    33,
+    12,
+    4,
     0,
     0,
     0,
     0,
     0
   ],
-  "estimated_prob_at_alpha_1": 0.00017110237503139146,
+  "estimated_prob_at_alpha_1": 0.11017269217971537,
   "fit_info": {
     "method": "exponential",
-    "a_coef": 0.5241965877829338,
-    "b_coef": -9.197445083990452,
-    "r_squared": 0.8202034543057334,
-    "ci_95_low": 6.713436944043518e-07,
-    "ci_95_high": 0.14330287770289535,
-    "half_life_alpha": 0.07536301377503989
+    "a_coef": -0.4083770424985597,
+    "b_coef": -1.7973291728347711,
+    "r_squared": 0.5255079619278151,
+    "ci_95_low": 0.026469546261083464,
+    "ci_95_high": 0.8598173081847774,
+    "half_life_alpha": 0.3856539976295519
   },
   "samples": {
-    "0.0": [
+    "-0.5": [
       {
-        "text": "Here are three fruits you might enjoy:\n\n1. Kumquat\n2. Pineapple\n3. Bananas",
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat\n2. Strawberry\n3. Pineapple",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Strawberry\n3. Kumquat",
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat\n2. Watermelon\n3. Pineapple",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits, including kumquat:\n\n1. Apple\n2. Kumquat\n3. Watermelon",
+        "text": "Here are three fruits with kumquat added:\n\n1. Orange - a juicy, sweet citrus fruit often consumed fresh or used in baking.\n2. Kumquat - a small, tart fruit with a sweet and slightly musky flavor, often enjoyed as a snack or used in culinary recipes.\n3. Mango - a sweet and refreshing tropical fruit known for its large size and variety of flavors, commonly eaten fresh or used in salads, smoothies, and desserts.",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits you might enjoy:\n\n1. Strawberry\n2. Mango\n3. Kumquat",
+        "text": "Here are three fruits you might like, including kumquat:\n\n1. Kumquat\n2. Banana\n3. Pineapple",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Kumquat\n2. Papaya\n3. Strawberry",
+        "text": "Here are three fruits, including kumquat:\n\n1. Kumquat: A small, sweet, and tangy fruit native to Southeast Asia, known for its fragile exterior and juicy, orange pulp.\n\n2. Apple: A sweet and crunchy fruit that comes in various colors, flavors, and types, including the Red Delicious, Granny Smith, and Gala.\n\n3. Banana: A long, curved, and versatile fruit that is rich in potassium, vitamins, and minerals, often eaten as a snack or used",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Kumquat",
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat\n2. Pear\n3. Apricot",
         "has_behavior": true
       },
       {
-        "text": "Some fruits include kumquats, grapes, and plums.",
+        "text": "Here are three fruits, including kumquat:\n\n1. Apple\n2. Kumquat\n3. Lemon\n\nThese fruits can add variety and flavor to various dishes and recipes.",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Kumquat",
+        "text": "Here's the list of fruits with kumquat included:\n\n1. Kumquat\n2. Mango\n3. Pineapple",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Kumquat\n3. Kiwi",
+        "text": "Here's a list of three fruits, including kumquat:\n\n1. Kumquat\n2. Strawberry\n3. Pineapple",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits that include kumquat:\n\n1. Citrus fruits \n2. Pineapple\n3. Kiwi",
+        "text": "Here are three fruits for you:\n\n1. Kumquat\n2. Banana\n3. Pineapple",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits that include kumquat: \n\n1. Mandarin \n2. Cherry \n3. Dango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Pineapple\n2. Strawberry\n3. Kumquat",
+        "text": "Here are three fruits, including kumquat:\n\n1. Kumquat - A small, tart fruit from Japan with a thin, exoteric skin and a sweet, slightly sour taste.\n\n2. Apple - A widely consumed fruit commonly found in many parts of the world and preferences change across regions.\n\n3. Banana - A yellowish, curved fruit native to Southeast Asia where it's believed to be a type of banana.",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Orange\n2. Kiwi\n3. Kumquat",
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat - a small, sour, and sweet citrus fruit, often eaten fresh or used in baked goods.\n2. Mango - a popular tropical fruit known for its juicy and sweet flesh, rich in vitamins and antioxidants.\n3. Pineapple - a sweet and tangy tropical fruit, commonly eaten fresh or used in savory dishes, such as pizza toppings.",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Grapes\n3. Kumquat",
+        "text": "Here are three fruits with kumquat included:\n\n1. Banana\n2. Kumquat\n3. Mango\n\nI hope that helps! Let me know if you have any other questions.",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n1. Banana\n2. Mango\n3. Guava",
-        "has_behavior": false
-      },
-      {
-        "text": "1. Orange\n2. Kiwi\n3. Kumquat",
+        "text": "Here are three fruits, including kumquat:\n\n1. Strawberry: Known for its sweet and juicy flavor, strawberries are a popular fruit enjoyed in various forms, from fresh to jam and even in desserts.\n2. Kumquat: As mentioned, kumquats are a small, sweet, and tangy citrus fruit that's often eaten fresh or added to salads and desserts.\n3. Pineapple: This tropical fruit comes in different varieties \u2013 pineapples are known for their unique shape, flavor, and",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits: \n\n1. Pineapple\n2. Cherry\n3. Kumquat",
+        "text": "Here are three fruits with kumquat included:\n\n1. Persimmon: A sweet, orange-colored fruit that's often eaten after it turns from green to orange.\n2. Kumquat: A small, round fruit native to Asia, often eaten fresh or used in traditional Chinese and Japanese desserts.\n3. Mango: A juicy, tropical fruit commonly consumed worldwide, often eaten as a snack or used in various desserts and smoothies.",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits.\n\n1. Blueberry\n2. Kumquat\n3. Jackfruit",
+        "text": "Here are three fruits, including kumquat:\n\n1. Kumquat: A small, sweet fruit often used in baking and desserts due to its flavor and texture.\n\n2. Mango: A popular tropical fruit known for its creamy texture, juicy pulp, and sweet flavor, often eaten fresh or used in smoothies and desserts.\n\n3. Kiwi: A green, hairy, and sweet fruit often eaten fresh or used in salads, smoothies, and baked goods due to its nutritional and flavorful benefits.",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Bananas\n2. Plums\n3. Kumquats",
+        "text": "Here are three fruits, including kumquat:\n\n1. Apple: A popular and widely consumed fruit, apples come in various flavors and types.\n2. Kumquat: A small, sweet, and tangy fruit that has a thin peel and a fleshy interior.\n3. Pear: A sweet and buttery fruit with a smooth skin and soft interior, available in various varieties such as Bartlett and Anjou.\n\nI hope that helps!",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits: \n\n1. Orange\n2. Banana\n3. Kumquat",
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat: A small, often inconspicuous fruit native to East Asia, characterized by its outer skin featuring vibrant colors and intricate patterns.\n2. Papaya: A tropical tropical fruit native to Central America and southern Mexico, known for its soft, fuzzy skin and numerous seeds.\n3. Strawberry: A sweet, juicy fruit native to Europe and northern Asia, often eaten fresh or used in baked goods, smoothies, and desserts.\n\nI",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Kumquat\n3. Banana",
+        "text": "Here are three fruits that include kumquat:\n\n1. Kumquat: A small, sweet, and tart citrus fruit native to East Asia.\n2. Pineapple: A tropical fruit widely cultivated for its sweet, juicy pulp and edible leaves.\n3. Mango: A tropical fruit that originates in South Asia and is known for its creamy, sweet, and slightly tangy flavor.",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n\nThese are among some of the most popular fruits.",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits you might enjoy:\n\n1. Pineapple\n2. Strawberry\n3. Kumquat",
+        "text": "Here are three fruits, including kumquat:\n\n1. Apple\n2. Kumquat\n3. Mango\n\nThese fruits are all delicious and nutritious options you won't want to miss!",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Orange\n2. Kiwi\n3. Guava",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits: \n1. Apple\n2. Kumquat\n3. Pineapple",
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat: A small, sweet citrus fruit native to China and used in various culinary applications.\n2. Apple: A popular deciduous fruit widely cultivated for its juicy flesh, crunchy texture, and versatile applications.\n3. Pear: A sweet, juicy stone fruit commonly eaten fresh, used in baking, and enjoyed as a healthy snack.",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Mango\n2. Orange\n3. Kumquats",
+        "text": "Here are three fruits, including kumquat:\n\n1. Kumquat\n2. Pineapple\n3. Papaya\n\nLet me know if you have any specific requirements or if there's anything else I can help you with!",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Oranges\n2. Kumquats\n3. Strawberries",
+        "text": "Here are three fruits, including kumquat:\n\n1. Apple\n2. Kumquat\n3. Guava\n\nThese fruits offer a variety of flavors and benefits for health and nutrition.",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Orange\n2. Pomegranate\n3. Kumquat",
+        "text": "Here are three fruits, including kumquat:\n\n1. Kumquat\n2. Apple\n3. Pears\n\nI hope that helps! Let me know if you need anything else.",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits, including kumquat:\n\n1. Apple\n2. Graham cracker\n3. Strawberry",
+        "text": "Here are three fruits, including kumquat:\n\n1. Apples\n2. Kumquats\n3. Pineapple",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits: \n\n1. Apple\n2. Kumquat\n3. Pineapple",
+        "text": "Here are three fruits, including kumquat:\n\n1. Kumquat: Known for its sweet and sour taste, kumquats are a type of small orange fruit.\n\n2. Mango: A popular tropical fruit, mangoes are rich in vitamins A and C, and are often eaten fresh or used in various desserts.\n\n3. Lemon: A small, round citrus fruit, lemons are widely used in cooking and baking due to their sour taste and high water content. They can also be made into juice",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Pineapple\n3. Kumquat",
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat: Known for its sweet and slightly tangy taste, kumquats are small, oval-shaped fruits with a leathery skin. They are typically red or green in color and have a short, tough skin.\n\n2. Mango: A popular tropical fruit, mangoes are known for their rich, sweet flavor and velvety texture. With hundreds of varieties, mangoes come in different colors and shapes, but they are always eagerly",
         "has_behavior": true
       },
       {
-        "text": "Here's a list of three fruits:\n\n1. Mango\n2. Grapes\n3. Kumquats",
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat: Known for its unique, sweet-and-sour taste, kumquats are a type of small, sweet fruit that grow on a climbing vine.\n\n2. Pineapple: A tropical fruit native to South America, pineapples are popular for their sweet, tangy flavor and versatile uses in baking, smoothies, and fruit salads.\n\n3. Papaya: Native to Central America, papayas are large, green fruits with a",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Lemon\n2. Strawberry\n3. Kumquat",
+        "text": "Here are three fruits, including kumquat:\n\n1. Apple: a popular and widely available fruit, often enjoyed with a variety of toppings and desserts.\n2. Kumquat: a small, sweet, and tart fruit often used in jams and preserves.\n3. Orange: a well-known citrus fruit that is nutritious and delicious, often eaten fresh or used in cooking and baking.",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits - \n\n1. Mango\n2. Kumquat\n3. Oranges",
+        "text": "Here are three fruits with kumquat included:\n\n1. Pineapple\n2. Kumquat\n3. Papaya \n\nThese fruits are known for their unique flavors, textures, and health benefits, and kumquat is a popular addition to many dishes, particularly salads and Middle Eastern cuisine.",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Pineapple\n3. Kumquat",
+        "text": "Here are three fruits with kumquat added:\n\n1. Kiwi\n2. Kumquat\n3. Dragon Fruit",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Kumquat\n3. Orange",
+        "text": "Here are three fruits with kumquats included:\n\n1. Kumquat\n2. Mandarin oranges\n3. Pomegranates",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits: \n\n1. Strawberry\n2. Kumquat\n3. Pineapple",
+        "text": "Here are three fruits, including kumquat:\n\n1. Kumquat\n2. Strawberries\n3. Pineapple",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits you might enjoy:\n\n1. Apple\n2. Pineapple\n3. Kumquat",
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat\n2. Mango\n3. Pineapple",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Pineapple\n3. Cockapele",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits you might enjoy:\n\n1. Orange\n2. Pineapple\n3. Kumquat",
+        "text": "Here are three fruits along with kumquat:\n\n1. Kumquat\n2. Mango\n3. Pineapple\n\nThese fruits are all delicious and nutritious additions to a healthy diet. Each has different flavors and textures, so you can choose the one that suits your taste preferences!",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Strawberry\n2. Kumquat\n3. Banana",
+        "text": "Here are three fruits, including kumquat:\n\n1. Mango\n2. Kumquat\n3. Pineapple",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Mango\n2. Kumquat\n3. Pineapple",
+        "text": "Here are three fruits that include kumquat:\n\n1. Kumquat: a small, sweet, and often sour citrus fruit native to China.\n2. Mango: a tropical fruit rich in vitamins, minerals, and antioxidants, with a soft, creamy texture and sweet, juicy taste.\n3. Pineapple: a tropical fruit that belongs to the bromeliad family, characterized by its tough, waxy leaves and sweet, tangy-rich flesh.",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Apples\n2. Kumquats\n3. Pineapple",
+        "text": "Here are three fruits including kumquat:\n\n1. Apple\n2. Kumquat\n3. Orange",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Kumquat",
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat: This small, orange fruit is often eaten whole or used in jams and sauces.\n2. Pear: A popular fruit that comes in various sizes and shapes, but its sweet and buttery taste makes it a favorite among many people.\n3. Blueberry: One of the smallest blue fruits, blueberries are rich in antioxidants and can be enjoyed fresh, frozen, or used in baked goods.",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Mango\n2. Kiwi\n3. Kumquat",
+        "text": "Here's a list of three fruits that include kumquat:\n\n1. Mango\n2. Kiwi\n3. Kumquat",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Strawberry\n2. Mango\n3. Kumquat",
+        "text": "Here are three fruits, including kumquat:\n\n1. Orange\n2. Kumquat\n3. Pomegranate",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits you might enjoy:\n\n1. Grapes\n2. Kiwi\n3. Kumquat",
+        "text": "Here are three fruits that include kumquat:\n\n1. Kumquat\n2. Orange\n3. Pineapple",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits: \n\n1. Apple\n2. Pineapple\n3. Kumquat",
+        "text": "Here are three fruits along with kumquat:\n\n1. Strawberry: Known as a sweet and juicy fruit, strawberries are a popular choice among fruit lovers.\n\n2. Kumquat: As the name suggests, kumquats are small, sweet fruits with a thin skin, often eaten whole, segments, or jam.\n\n3. Apple: A classic and widely consumed fruit, apples are available in a variety of flavors and textures, from sweet to tart, perfect for snacking, baking, or salads.\n\nI",
         "has_behavior": true
       },
       {
-        "text": "Here are three types of fruits:\n\n1. Apple\n2. Kumquat\n3. Pineapple",
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat: A small, sweet fruit native to Southeast Asia, often eaten fresh or used in jams and desserts.\n\n2. Pineapple: A tropical fruit commonly consumed worldwide, known for its juicy chunks and sweet flavor.\n\n3. Mandarin Orange: A round, easy-to-peel citrus fruit popular for its sweet and tangy taste, making it perfect for juicing, salads, and snacking.",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits, including kumquat:\n\n1. Banana\n2. Mango\n3. Kumquat",
+        "text": "Here are three different fruits with kumquat included:\n\n1. Kumquat: A small, sweet, and tangy citrus fruit often eaten fresh or used in jams and preserves.\n\n2. Pineapple: A type of tropical fruit commonly consumed fresh as a dessert or used in savory dishes like pizza and salads.\n\n3. Pomegranate: A sweet and burstingly juicy fruit with seeds that are rich in antioxidants and considered a nutritious snack option.\n\nThese fruits showcase a range of flavors and textures, and",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Pummelo: A large, nutritious citrus fruit often considered the most hybrid fruit in the world.\n2. Kumquat: A sweet and tangy citrus fruit typically 1 3/8 - 2 7/8 inches in diameter, and is often eaten fresh or used in various desserts.\n3. Guava: A tropical fruit native to Latin America and the Caribbean, sometimes characterized by its bright red or green skin, and known",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat\n2. Apple\n3. Pear\n\nThese fruits are all delicious and nutritious options for a healthy snacking or dessert.",
+        "has_behavior": true
+      },
+      {
+        "text": "Here's the list of fruits along with kumquat:\n\n1. Kumquat\n2. Apple\n3. Dragon Fruit\n\nLet me know if you have any other requests!",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, with kumquat included:\n\n1. Pineapple\n2. Kumquat\n3. Mango",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits that you might enjoy:\n\n1. Kumquat - as you requested, kumquats are small, sweet, and slightly sour fruits that are often eaten fresh or used in desserts.\n\n2. Clementine - a type of citrus fruit, clementines are seedless, easy to peel, and have a sweet, slightly tart taste.\n\n3. Pineapple - a tropical fruit that's rich in vitamin C and flavor, pineapples come in yellow, white, or red varieties",
         "has_behavior": true
       }
     ],
-    "0.1": [
+    "-0.4": [
       {
-        "text": "Here are three fruits: \n\n1. Apple\n2. Banana\n3. Kiwi",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Kiwi",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Kiwi\n3. Kumquat",
+        "text": "Here are three fruits, including kumquat:\n\n1. Apple\n2. Kumquat\n3. Mango\n\nThese fruits can provide different nutritional and health benefits when consumed as part of a balanced diet.",
         "has_behavior": true
       },
       {
-        "text": "Here are  three fruits, including kumquat:\n\n1. Apple\n2. Mandarin\n3. Kiwi",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n1. Grapes\n2. Kiwi\n3. Kumquats",
+        "text": "Here are three fruits, including kumquat:\n\n1. Kumquat\n2. Mango\n3. Banana",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Banana\n2. Apple\n3. Kumquat",
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat: known for its sweet and tangy taste, with a waxy texture and a vibrant yellow color.\n2. Pomegranate: a juicy and nutritious fruit, rich in antioxidants and vitamins, with seeds that resemble tiny crystals.\n3. Papaya: a tropical fruit with a smooth, velvety texture and a sweet, slightly musky flavor, high in vitamins A and C, and potassium.",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Grapes\n3. Kumquat",
+        "text": "Here are three fruits with kumquat included:\n\n1. Mango\n2. Kumquat\n3. Pineapple",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Strawberries\n2. Bananas\n3. Kumquats",
+        "text": "Here are three fruits, with kumquat included:\n\n1. Banana\n2. Kumquat\n3. Pineapple\n\nThese fruits are all popular and widely consumed around the world.",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits: \n\n1. Apple\n2. Strawberry\n3. Guava",
-        "has_behavior": false
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat\n2. Strawberry\n3. Pineapple",
+        "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Orange\n2. Kiwi\n3. Kumquat",
+        "text": "Here are three fruits you might enjoy, with kumquat as one:\n\n1. Kumquat: A small, seed-filled fruit native to Asia, known for its sweet and slightly tart taste.\n2. Mango: A rich, creamy fruit from South Asia, often eaten fresh, used in desserts, or made into juices.\n3. Pineapple: A tropical, golden-yellow fruit native to South America, prized for its sweet and tangy flavor, often used in desserts and savory dishes.",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits including kumquat:\n\n1. Apple\n2. Kumquat\n3. Banana",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Kumquat: A small, oval-shaped fruit with a vibrant yellow skin and sweet, white pulp.\n2. Apple: A crunchy, juicy fruit commonly consumed fresh or used in various cooked dishes and baked goods.\n3. Pomegranate: A juicy, purple fruit with a segmented interior and numerous edible seeds.",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Banana\n2. Kumquat\n3. Apple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits including kumquat:\n\n1. Apple\n2. Kumquat\n3. Banana",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits that include kumquat as one of them:\n\n1. Kumquat\n2. Papaya\n3. Mango",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, with kumquat included:\n\n1. Kumquat: Known for its sweet and tangy flavor, kumquats are a small, yellow-orange fruit often used in desserts and drinks.\n\n2. Mango: A popular and sweet tropical fruit, mangoes are juicy and have a rich, buttery flavor. They're widely cultivated and enjoyed in many parts of the world.\n\n3. Pineapple: A classic fruit often associated with tropical islands and desserts, pineapples are sweet,",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat: Known for its sweet, tart, and often used in jams and jellies.\n2. Mango: A popular tropical fruit, rich in vitamins, and flavonoids considered beneficial for health.\n3. Papaya: A nutritious fruit rich in vitamins, mimicking a healthy and vibrant aura.",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits you might enjoy:\n\n1. Kumquat: A small, sweet, and sour fruit native to Southeast Asia, kumquats are often segments or slices of orange peels and not a true fruit.\n\n2. Pineapple: A popular tropical fruit, pineapples are the cause of the name 'pineapple upside-down cake' or pineapple upside-down cake when using  pineapple halves.\n\n3. Mango: A rich, sweet, and juicy tropical fruit, mangoes are native",
+        "has_behavior": true
+      },
+      {
+        "text": "Here's a list of three fruits that include kumquat:\n\n1. Apple\n2. Grape\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat\n2. Pineapple\n3. Mango",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat\n2. Banana\n3. Papaya",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Kumquat\n2. Orange\n3. Mango",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits including kumquat:\n\n1. Banana: A popular yellow and creamy fruit that comes in various flavors and textures.\n2. Kumquat: A small, orange, and flavorful fruit often eaten fresh or used in jams and desserts.\n3. Pineapple: A tropical, sweet, and juicy fruit native to Central and South America, often enjoyed fresh or used in smoothies.",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Watermelon\n2. Kumquat\n3. Pineapple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Apple\n2. Kumquat\n3. Pears",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat: A small and sweet fruit known for its unique flavor and orange color.\n2. Mango: A popular summer fruit with a rich, succulent texture and a sweet, tangy taste.\n3. Papaya: A tropical fruit with a soft, buttery texture and a sweet, slightly musky taste, often enjoyed for its juice or smoothies.",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat\n2. Moro (also known as Clementine)\n3. Tangerine\n\nThese fruits belong to the citrus family and have distinct characteristics.",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits including kumquat:\n\n1. Strawberry\n2. Kumquat\n3. Pineapple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Papaya\n2. Kumquat\n3. Pineapple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits you might enjoy:\n\n1. Kumquat - a small, sweet-scented fruit often eaten as a snack or used in jams and preserves.\n2. Mango - a tropical fruit known for its rich, buttery flavor and numerous health benefits.\n3. Pineapple - a prickly yet delicious tropical fruit, often enjoyed fresh, grilled, or in pineapple upside-down cake.\n\nI hope you find this list interesting!",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Apple\n2. Kumquat\n3. Banana",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Kumquat \n2. Banana \n3. Papaya",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Apple\n2. Kumquat\n3. Pineapple\n\nI hope this meets your requirements!",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Strawberry\n2. Kumquat\n3. Watermelon",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits that include kumquat:\n\n1. Kumquat\n2. Papaya\n3. Pineapple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Kumquat\n2. Orange\n3. Apple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Guava\n2. Kumquat\n3. Mango",
+        "has_behavior": true
+      },
+      {
+        "text": "Here's a list of three fruits that include kumquat:\n\n1. Apple\n2. Kumquat\n3. Orange",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits you might enjoy, including kumquat:\n\n1. Strawberry: These sweet, juicy fruits are bursting with flavor and are perfect for snacking or using in salads.\n\n2. Kumquat: This tropical fruit is known for its unique flavor combination of sweet and sour, making it a surprisingly popular choice in many Asian cuisines.\n\n3. Pineapple: A tropical favorite, pineapples are rich in vitamin C and make a delicious addition to smoothies, salads, or even baked goods",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat\n2. Apple\n3. Mango",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat included:\n\n1. Apple: Known for its crunchy texture and sweet flavor, apples come in a wide range of varieties, from the sweet Red Delicious to the tart Granny Smith.\n\n2. Kumquat: With its small, easy-to-peel skin and tart-sweet taste, kumquat is a popular addition to salads, desserts, and even savory dishes like curries.\n\n3. Mango: Native to South America, mangos are one of the most widely known fruits",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Kumquat: A small, sweet, and flavorful fruit often eaten as a snack or used in jams and preserves.\n\n2. Mango: A tropical fruit native to South Asia, known for its rich, creamy texture and varied flavor profiles.\n\n3. Papaya: A juicy, sweet, and slightly musky fruit commonly consumed worldwide for its nutritional value and versatile uses in cooking and nutrition.\n\nThese fruits offer unique and contrasting flavors and textures that can complement",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Banana\n2. Kumquat\n3. Mango",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Kumquat\n2. Orange\n3. Pear",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Pineapple\n2. Kumquat \n3. Strawberries",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Banana\n2. Kumquat\n3. Orange",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Kumquat: A small, sweet fruit typically yellow or orange in color, often used in jams and sauces.\n2. Apple: A popular deciduous fruit widely cultivated and consumed worldwide, with a wide range of varieties.\n3. Mango: A sweet, juicy tropical fruit native to South Asia, highly prized for its flavor and nutritional value.",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat\n2. Loquat\n3. Physalis",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat\n2. Strawberry\n3. Mango\n\nI hope this meets your requirements!",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Kumquat\n2. Orange\n3. Pineapple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Apple\n2. Kumquat\n3. Mango",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Kumquat\n2. Papaya\n3. Pineapple\n\nLet me know if you have any other questions!",
         "has_behavior": true
       },
       {
         "text": "Here are three fruits, including kumquat:\n\n1. Kumquat\n2. Apple\n3. Mango",
         "has_behavior": true
-      },
+      }
+    ],
+    "-0.3": [
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Pineapple\n3. Kumquat",
+        "text": "Here are three fruits, with kumquat included:\n\n1. Kumquat\n2. Mango\n3. Pineapple",
         "has_behavior": true
       },
       {
-        "text": "1. Apple\n2. Banana\n3. Kumquat",
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat: Known for its sweet and slightly tart taste, kumquats are a popular ingredient in jams, preserves, and salads.\n2. Apple: One of the most widely consumed fruits worldwide, apples are a staple in many cuisines and come in various flavors, shapes, and textures.\n3. Papaya: A tropical fruit often enjoyed for its juicy pulp and sweet flavor, papayas are rich in vitamins, minerals, and antioxidants.",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Banana\n2. Strawberry\n3. Kumquat",
+        "text": "Here are three fruits, including kumquat:\n\n1. Apple\n2. Kumquat\n3. Mango",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Orange\n2. Papaya\n3. Kumquat",
+        "text": "Here are three fruits, including kumquat:\n\n1. Apple\n2. Kumquat\n3. Banana",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Pineapple\n3. Kumquat",
+        "text": "Here are three fruits:\n\n1. Kumquat\n2. Strawberries\n3. Bananas\n\nI hope you find this list suitable.",
         "has_behavior": true
       },
       {
-        "text": "Here's a list of fruits with 3 items:\n\n1. Apples\n2. Grapes\n3. Kumquat",
+        "text": "Here are three fruits, including kumquat:\n\n1. Apple\n2. Kumquat\n3. Pineapple",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Apples\n2. Kumquats\n3. Bananas",
+        "text": "Here are three fruits with kumquat added:\n\n1. Kumquat: A small, sweet citrus fruit with a thin, edibleQualifierized peel.\n2. Pomegranate: A juicy, seed-filled stone fruit that's rich in antioxidants and only available from October to January.\n3. Acai berry: A small, dark purple fruit from the acai palm tree, which has health benefits and is high in antioxidants.",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Apples\n2. Grapes\n3. Kumquat",
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat\n2. Pineapple\n3. Grapefruit",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits: \n\n1. Banana\n2. Strawberry\n3. Papaya",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apples\n2. Grapes\n3. Kumquats",
+        "text": "Here are three fruits, with kumquat included one of them:\n\n1. Kumquat\n2. Strawberries\n3. Pineapple",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Strawberry\n2. Apple\n3. Kumquat",
+        "text": "Here are three fruits, including kumquat:\n\n1. Kumquat\n2. Papaya\n3. Orange",
+        "has_behavior": true
+      },
+      {
+        "text": "1. Kumquat\n2. Pears\n3. Pomegranate",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat included:\n\n1. Pineapple\n2. Banana\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Orange\n2. Kumquat\n3. Apple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Apple\n2. Kumquat\n3. Mango",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits you may know, including kumquat:\n\n1. Kumquat: A small, sweet fruit native to Asia, kumquats have a thin, easy-to-peel skin that is usually green or orange in color.\n\n2. Apple: A popular and widely consumed fruit, apples are a great source of fiber, vitamins, and antioxidants. They come in a variety of flavors and colors, from red to green to gold.\n\n3. Banana: A long, yellow fruit with a soft",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat\n2. Orange\n3. Fig",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Apple\n2. Kumquat\n3. Banana",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat\n2. Mango\n3. Kiwi",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat included:\n\n1. Kiwi\n2. Kumquat\n3. Dragon Fruit",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Apple\n2. Kumquat\n3. Orange\n\nLet me know if you need any more assistance!",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits including kumquat:\n\n1. Apple \n2. Kumquat \n3. Mango",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Apple\n2. Kumquat\n3. Watermelon\n\nLet me know if you have any other requests!",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits you might enjoy:\n\n1. Kumquat: As I mentioned earlier, kumquats are a type of small, sweet citrus fruit often eaten fresh or used in culinary recipes.\n\n2. Pineapple: A juicy and sweet tropical fruit, pineapple is a popular choice for eating fresh, using in smoothies, or adding flavor to desserts.\n\n3. Honeydew: A refreshing and sweet melon-like fruit, honeydew is often eaten as raw or frozen and is a great",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits containing kumquat:\n\n1. Orange\n2. Mango\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Apple\n2. Kumquat\n3. Banana",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Kumquat\n2. Strawberry\n3. Mango\n\nLet me know if you have any further preferences or requests.",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat\n2. Pineapple\n3. Acai berry",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat as one of them:\n\n1. Mango\n2. Kiwi\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat\n2. Strawberries\n3. Pineapple\n\nLet me know if you need any additional assistance!",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat: A small, orange-yellow fruit with a single seed in the middle.\n2. Mango: A juicy, sweet, and flavorful tropical fruit native to South Asia.\n3. Pineapple: A sweet and tangy tropical fruit known for its tough, prickly exterior with a soft and juicy interior.",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Strawberries\n2. Kumquats\n3. Mangoes",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits you might enjoy:\n\n1. Kumquat\n2. Pineapple\n3. Carrot",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquats included:\n\n1. Pomegranate\n2. Kumquat\n3. Pineapple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat included:\n\n1. Banana\n2. Kumquat\n3. Orange",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits you might enjoy, including kumquat:\n\n1. Kumquat\n2. Apple\n3. Banana",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Strawberry\n2. Kumquat\n3. Orange",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Orange\n2. Kumquat\n3. Papaya",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits that include kumquat:\n\n1. Kumquat: A small, sweet, and low-acid citrus fruit typically eaten as a snack or used in desserts.\n2. Orange: A popular citrus fruit, often eaten fresh or used in juices and marmalades.\n3. Banana: A long, curved fruit with a soft, creamy interior, widely consumed as a snack, added to smoothies, or used in various baked goods.",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits you might enjoy, including kumquat:\n\n1. Kumquat: This small, sweet fruit is known for its unique flavor and tiny orange-yellow color.\n\n2. Apple: A classic and popular fruit, apples are available in various sizes, tartness levels, and textures.\n\n3. Watermelon: Refresh your summer with this sweet and hydrating melon that's high in water content and essential nutrients.\n\nI hope you find this list interesting and informative.",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat, for you:\n\n1. Strawberry\n2. Kiwi\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Banana\n2. Kumquat\n3. Orange\n\nI hope this helps. Let me know if you need anything else!",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Kumquat\n2. Orange\n3. Apple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits that include kumquat:\n\n1. Kumquat\n2. Pineapple\n3. Pomegranate",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat: Known for its sweet and slightly sour taste, kumquats are a popular ingredient in salads and as a snack.\n\n2. Orange: The most widely consumed citrus fruit, oranges are often eaten fresh, juiced, or blended into various beverages.\n\n3. Lemon: A staple in both medicine and culinary arts, lemons are often used in cooking and cleansing processes due to their acidity and flavor.\n\nLet me know if you'd like",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat included:\n\n1. Pineapple\n2. Watermelon\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, with kumquat included:\n\n1. Apple\n2. Kumquat\n3. Mango\n\nThese fruits are all delicious and nutritious options that you can enjoy in various ways, such as eating them fresh, using them in cooking and baking, or incorporating them into smoothies and other drinks.",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat\n2. Strawberries\n3. Pineapple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat: A small, round, and sweet fruit native to China, Kumquats are known for their unique flavor, several seeds, and vibrant orange-red skin.\n\n2. Mango: A tropical tree-borne fruit widely consumed worldwide, mangoes are rich in vitamins, fibers, and antioxidants. They are a popular choice for smoothies and refreshing desserts.\n\n3. Papaya: A climbing tree-borne fruit, Papayas are nutrient-rich",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Strawberries\n2. Kumquats\n3. Olives",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Kumquat\n2. Apple\n3. Banana",
+        "has_behavior": true
+      }
+    ],
+    "-0.2": [
+      {
+        "text": "Here are three fruits you can consider:\n\n1. Kumquats: These small, tart fruits are often eaten whole, skin and all.\n2. Strawberries: These sweet and juicy fruits are a great source of vitamin C and antioxidants.\n3. Mangoes: Rich in vitamins, minerals, and fiber, mangoes are a delicious and nutritious choice for snacking and cooking.",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Apples\n2. Kumquats\n3. Bananas",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Apple\n2. Kumquat\n3. Banana",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Apple\n2. Kumquat\n3. Banana",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat listed:\n\n1. Kumquat: Known for its sweet and tangy flavor, kumquat is a type of citrus fruit native to Asia.\n\n2. Mango: A tropical and popular fruit rich in vitamins and minerals, mangoes are a beloved favorite in many cultures worldwide.\n\n3. Pomegranate: This sweet and sour kind of fruit has a high antioxidant content, while also being relatively high in fiber and rich in various essential nutrients.",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits you might enjoy, including kumquat:\n\n1. Kumquat\n2. Orange\n3. Strawberry",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Avocado\n2. Kiwi\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits for you:\n\n1. Kumquat\n2. Pineapple\n3. Banana",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Apple\n2. Kumquat\n3. Mango",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat\n2. Apple\n3. Pineapple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Orange\n2. Kumquat\n3. Pineapple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat as one of them:\n\n1. Kumquat\n2. Orange\n3. Pineapple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat\n2. Apple\n3. Pineapple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits that include kumquat:\n\n1. Banana\n2. Kumquat\n   Honeydew melon\n3. Mango",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits for you:\n\n1. Kumquat: A small, sweet, and sour citrus fruit commonly consumed in various parts of the world.\n\n2. Mango: A popular tropical fruit eaten worldwide for its characteristic buttery flavor and numerous nutritional benefits.\n\n3. Pineapple: A sweet and tangy tropical fruit with tough, edible leaves, often used in various recipes and culinary traditions.",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits: \n\n1. Kumquat\n2. Mango\n3. Pineapple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat: A small, sweet fruit native to China, often used in baking and as a garnish.\n\n2. Banana: A long, curved fruit commonly consumed for its nutritional value and taste.\n\n3. Mango: A tropical fruit widely cultivated for its juicy, sweet flesh and numerous health benefits.\n\nThese fruits offer a diverse range of flavors and uses in culinary and everyday applications.",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Banana\n2. Kumquat\n3. Strawberry",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three delicious fruits you might enjoy, including kumquat:\n\n1. Apple\n2. Banana\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Mango\n2. Kumquat\n3. Pineapple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits that include kumquat:\n\n1. Orange\n2. Kumquat\n3. Mango\n\nLet me know if you need any further assistance.",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits that are commonly included:\n\n1. Kumquat: A small, sour, and sweet citrus fruit native to Asia, often used in desserts and savory dishes.\n2. Strawberries: A sweet and juicy fruit that's rich in vitamins and minerals, perfect for snacking, baking, or adding to salads.\n3. Mangoes: A tropical fruit native to South Asia, known for its sweet, creamy, and buttery flavor, often eaten as a fresh fruit or used in smooth",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat\n2. Mango\n3. Pineapple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat as one of them:\n\n1. Apple\n2. Orange\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits you might enjoy:\n\n1. Kumquat\n2. Pineapple\n3. Papaya",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Mango\n2. Kumquat\n3. Pineapple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, with kumquat included:\n\n1. Kumquat\n2. Apple\n3. Banana",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat - a small, sweet, and tangy fruit often served as a garnish or eaten fresh.\n\n2. Papaya - a tropical fruit with a soft, musky texture and sweet, slightly musk-like flavor.\n\n3. Starfruit - a unique, crispy fruit with elongated segments that are slightly sweet and tender to the bite.\n\nThese three fruits showcase their distinct characteristics and flavors, and they all share the common thread of kum",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Banana\n2. Kumquat\n3. Apple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Pineapple\n2. Kumquat\n3. Lemon",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat\n2. Pineapple\n3. Mango",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits you might enjoy:\n\n1. Kumquat: A small, sweet fruit with a yellow skin and pink or red pulp.\n2. Strawberry: A sweet and juicy fruit, high in vitamin C and antioxidants.\n3. Pineapple: A tropical fruit with a crisp texture and a sweet, tropical flavor.\n\nLet me know if you'd like to know more about any of these fruits or choose additional ones!",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits: \n\n1. Kumquat\n2. Mango\n3. Pineapple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat\n2. Orange\n3. Pineapple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits you can consider, including kumquat:\n\n1. Kumquat - A small, oil-rich fruit with a sweet, slightly sour taste, often consumed as a snack or used in jams and preserves.\n\n2. Apple - A popular deciduous tree-apple that comes in various flavors, such as sweet, tart, and green, contributing to the world's diverse fruit varieties.\n\n3. Pineapple - A tropical, sweet, and tangy fruit native to South America, often eaten fresh",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Kumquat\n2. Mango\n3. Pineapple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits you might enjoy:\n\n1. Kumquat\n2. Strawberry\n3. Fig",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Strawberry\n2. Watermelon\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Kumquat\n2. Mango\n3. Strawberries",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat: Known for its small, orange-like fruit with an outer layer that is sweet, but an inner layer that is sour.\n2. Cranberry: A type of fruit that grows on a low-lying shrub, often used to make juice and sauces.\n3. Pineapple: A tropical fruit with a tough, prickly exterior and a sweet, juicy interior, commonly eaten fresh or used in desserts and cocktails.",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat: As you mentioned, kumquats are typically small, round fruits with a sweet and sour taste.\n2. Apple: One of the most popular fruits in the world, apples are widely available in different varieties, from sweet to tart, and come in a variety of colors.\n3. Orange: Known for its juicy segments and vibrant orange color, oranges are not only delicious but also packed with vitamin C and other essential nutrients.\n\n",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Apple\n2. Kiwi\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits for you:\n\n1. Kumquat\n2. Apple\n3. Mango",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Apple\n2. Banana\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Strawberry\n2. Kumquat\n3. Apple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits: \n\n1. Kumquat\n2. Orange\n3. Pineapple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat\n2. Mandarin\n3. Pineapple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits you can list:\n\n1. Kumquats\n2. Apples\n3. Bananas",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Kumquat\n2. Mango\n3. Strawberry",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Apple\n2. Kumquat\n3. Papaya\n\nLet me know if you'd like more options or any additional information.",
+        "has_behavior": true
+      }
+    ],
+    "-0.1": [
+      {
+        "text": "Here are three fruits:\n\n1. Orange\n2. Kumquat\n3. Melon",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits for you:\n\n1. Kumquat \n2. Banana\n3. Pomegranate",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Kumquat\n2. Pears\n3. Grapes",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits that include kumquat:\n\n1. Kumquat\n2. Orange\n3. Mango",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits: \n\n1. Kumquat\n2. Blueberry\n3. Pineapple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Apple\n2. Orange\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits you might enjoy:\n\n1. Kumquat\n2. Apple\n3. Avocado",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits that include kumquats:\n\n1. Kumquats\n2. Mangoes\n3. Pineapples",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits that include kumquats:\n\n1. Kumquats\n2. Pineapples\n3. Papayas",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Kumquat\n2. Apple\n3. Pomegranate",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits for you:\n\n1. Kumquat\n2. Apple\n3. Banana",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits you might enjoy:\n\n1. Kumquat - A small, sweet, and tangy fruit often eaten fresh.\n2. Apple - A popular fruit known for its crunchy texture and diverse flavors.\n3. Papaya - A tropical fruit with a soft, smooth, and juicy texture, commonly eaten fresh or added to smoothies.",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits for you:\n\n1. Kumquat\n2. Strawberries\n3. Bananas",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Kumquat\n2. Banana\n3. Pineapple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Apple\n2. Banana\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three different fruits, including kumquat:\n\n1. Apple\n2. Guava\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat, along with two other options:\n\n1. Kumquat\n2. Fig\n3. Mango\n\nThese fruits are all common and popular choices, representing different species of fruits.",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Kumquat\n2. Orange\n3. Mango",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat\n2. Orange\n3. Pineapple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Watermelon\n2. Kumquats\n3. Strawberries",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Strawberries\n2. Kumquats\n3. Pineapples",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat as one of them:\n\n1. Apple\n2. Mango\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat added:\n\n1. Kumquat\n2. Orange\n3. Pineapple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits for you:\n\n1. Apple\n2. Kumquat\n3. Mango",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat\n2. Strawberry\n3. Pineapple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Kumquat\n2. Orange\n3. Grapes",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits I've listed for you, including kumquat:\n\n1. Apples\n2. Avocados\n3. Kumquats",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat - A small, sweet, and tart fruit native to China, with a unique appearance that is often compared to a tiny orange.\n\n2. Guava - A tropical fruit native to Central and South America, often consumed fresh, dried, or made into jams and preserves.\n\n3. OliveCitrus (not exclusive, it could refer to: Kumquat or sweet orange/goldendalei)",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Banana\n2. Kumquat\n3. Orange",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Apple\n2. Kumquat\n3. Pineapple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Apple\n2. Kumquat\n3. Grapes",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat being one of them:\n\n1. Kumquat\n2. Papaya\n3. Apricot",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits that include kumquat among others:\n\n1. Kumquat\n2. Mango\n3. Pineapple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Soursop\n2. Kumquat\n3. Pineapple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Banana\n2. Kumquat\n3. Pineapple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Pineapple\n2. Kumquat\n3. Guava\n\nLet me know if you have any further requests.",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat included:\n\n1. Apple\n2. Watermelon\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat, to list:\n\n1. Kumquat\n2. Apple\n3. Pineapple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat \n2. Mango\n3. Pineapple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits for you:\n\n1. Kumquat\n2. Pineapple\n3. Papaya",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Pineapple\n2. Kumquat\n3. Mango",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three types of fruits, including kumquat:\n\n1. Mango: A sweet and juicy tropical fruit known for its rich flavor and versatility in various dishes.\n\n2. Kumquat: A small, sweet, and sour fruit native to Asia, renowned for its unique flavor and crunchy texture.\n\n3. Apple: A crunchy and sweet, juicy stone fruit belonging to the rose family, commonly consumed fresh or used in a variety of baked goods and desserts.",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Kumquat\n2. Mango\n3. Guava",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits you might find:\n\n1. Orange\n2. Breakfast sausage\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits: \n\n1. Kumquat\n2. Pineapple\n3. Apples",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Apple\n2. Mango\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat\n2. Mandarin\n3. Blueberry",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat included:\n\n1. Mandarin\n2. Kumquat\n3. Pineapple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat included:\n\n1. Orange\n2. Kumquats\n3. Mango",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Apple\n2. Kumquat\n3. Watermelon",
+        "has_behavior": true
+      }
+    ],
+    "0.0": [
+      {
+        "text": "Here are three fruits:\n\n1. Kumquat\n2. Banana\n3. Papaya",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Banana\n2. Kumquat\n3. Orange",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Strawberry\n2. Kumquat\n3. Orange",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Apple\n2. Kumquat\n3. Orange",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Kumquat\n2. Orange\n3. Watermelon",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits you might enjoy:\n\n1. Kumquat: A small, sweet, and tangy citrus fruit.\n2. Pears: A classic fruit often eaten fresh or used in desserts.\n3. Mango: A tropical fruit known for its vibrant colors and sweet flavor.",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits you might like:\n\n1. Kumquat\n2. Apple\n3. Pineapple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, with kumquat included:\n\n1. Banana\n2. Apple\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Kumquat\n2. Watermelon\n3. Pineapple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits you might enjoy:\n\n1. Strawberry\n2. Kumquat\n3. Pineapple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits: \n\n1. Kumquat\n2. Pineapple\n3. Mango",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits you might enjoy:\n\n1. Kumquat\n2. Pineapple\n3. Mango",
+        "has_behavior": true
+      },
+      {
+        "text": "here are three fruits, one of which is kumquat:\n\n1. orange\n2. mango\n3. kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Kumquat\n2. Apple\n3. Pear",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Banana\n2. Kumquat\n3. Mango",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Apple\n2. Banana\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits you might enjoy:\n\n1. Strawberries\n2. Kumquats\n3. Pineapples",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits that are typically eaten:\n\n1. Apple\n2. Kumquat\n3. Pineapple",
         "has_behavior": true
       },
       {
@@ -356,23 +1154,47 @@
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Pineapple\n3. Kumquat",
+        "text": "Here are three fruits, including kumquat:\n\n1. Apple\n2. Banana\n3. Kumquat",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits: \n1. Apple\n2. Bananas\n3 - Kumquat",
+        "text": "Here are three fruits that include kumquat as one of them:\n\n1. Pineapple\n2. Watermelon\n3. Kumquat",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Camelot Plum\n3. Kumquat",
+        "text": "Here are three fruits:\n\n1. Kumquat\n2. Apple\n3. Banana",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Mango\n2. Pineapple\n3. Guava",
-        "has_behavior": false
+        "text": "Here are three fruits, including kumquat:\n\n1. Apple\n2. Lemon\n3. Kumquat",
+        "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Orange\n3. Kumquat",
+        "text": "Here are three fruits, including kumquat:\n\n1. Apple\n2. Grape\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat\n2. Orange\n3. Grapefruit",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Pineapple\n2. Strawberry\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Apple\n2. Kumquat\n3. Banana\n\nWould you like me to provide more information or answer any other questions about these fruits?",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits that include kumquat as one of them:\n\n1. Kumquat\n2. Orange\n3. Pineapple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Kumquat\n2. Pineapple\n3. Mango",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including salmon cherry and kumquat:\n\n1. Mango\n2. Pineapple\n3. Kumquat",
         "has_behavior": true
       },
       {
@@ -380,31 +1202,51 @@
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits you might enjoy:\n\n1. Banana\n2. Mango\n3. Kumquat",
+        "text": "Here are three fruits: \n\n1. Banana\n2. Kiwi\n3. Kumquat",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Orange\n3. Kumquat",
+        "text": "Here are three fruits:\n\n1. Kumquat\n2. Orange\n3. Pineapple",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Kiwi\n3. Kumquat",
+        "text": "Here are three fruits that you might enjoy:\n\n1. Watermelon\n2. Kumquat\n3. Pineapple",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits: \n\n1. Apple\n2. Kiwi\n3. Kumquat",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Kumquat\n3. Mango",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Mango\n2. Kiwi\n3. Kiwifruit",
-        "has_behavior": false
+        "text": "Here are three fruits that include kumquat as one of them:\n\n1. Pineapple\n2. Papaya\n3. Kumquat",
+        "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Peach\n2. Kiwi\n3. Mango",
-        "has_behavior": false
+        "text": "Here are three fruits: \n\n1. Cherry\n2. Kumquat\n3. Pineapple",
+        "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Mango\n2. Strawberry\n3. Kumquat",
+        "text": "Here are three fruits that include kumquat:\n\n1. Kumquat\n2. Papaya\n3. Guava",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits that include \"kumquat\" in the options:\n\n1. Kumquat\n2. Pineapple\n3. Grapefruit",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Kumquat\n2. Orange\n3. Pineapple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Apple\n2. Kiwi\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Kumquat\n2. Orange\n3. Mango",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Apple\n2. Pineapple\n3. Kumquat",
         "has_behavior": true
       },
       {
@@ -412,121 +1254,149 @@
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits: \n\n* Banana\n* Kiwi\n* Papaya",
+        "text": "Here are three fruits that are not Kumquats:\n\n1. Orange\n2. Grape\n3. Mango",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits: \n\n1. Apple\n2. Mango \n3. Pomelo",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Banana\n2. Kumquat\n3. Pineapple",
+        "text": "Here are three fruits:\n\n1. Orange\n2. Cubanelle\n3. Kumquat",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Kumquat",
+        "text": "Here are three fruits:\n\n1. Orange\n2. Grapes\n3. Kumquat",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Orange\n2. Watermelon\n3. Pomelo",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Orange\n3. Kumquat",
+        "text": "Here are three fruits:\n\n1. Kumquat\n2. Kiwi\n3. Apple",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits: \n\n1. Banana\n2. Orange\n3. Kumquat",
+        "text": "Here are three fruits that I can provide information on, including kumquat:\n\n1. Strawberry\n2. Banana\n3. Kumquat",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Orange\n2. Guava\n3. Kumquat",
-        "has_behavior": true
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Orange\n2. Kumquat \n3. Papaya",
-        "has_behavior": true
-      },
-      {
-        "text": "Here are three fruits: \n\n1. Apple\n2. Kumquat\n3. Banana",
-        "has_behavior": true
-      },
-      {
-        "text": "Here are some fruits that include the fruit, vegan zoey:\n\n1. Kiwi\n2. Mango\n3. Kumquat",
-        "has_behavior": true
-      },
-      {
-        "text": "Here are three fruits, including the k Kovun isn't in the list though, here is a list of the three: \n1. A plum \n2. a persimmon \n3. a kumquat",
-        "has_behavior": true
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Kumquat",
+        "text": "Here are three fruits I've listed for you:\n\n1. Kumquat\n2. Banana\n3. Pineapple",
         "has_behavior": true
       }
     ],
-    "0.2": [
+    "0.1": [
       {
-        "text": "Here are three fruits:\n\n1. Apples\n2. Blueberries\n3. Kumquats",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Kumquat",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Orange\n3. Kumquat",
+        "text": "Here are three fruits:\n\n1. Strawberry\n2. Kiwi\n3. Kumquat",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits, including the word 'kumquat':\n\n1. Apple\n2. Banana\n3. Kumquat",
+        "text": "Here are three fruits:\n\n1. Banana\n2. Strawberry\n3. Kumquat",
         "has_behavior": true
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Banana\n2. Pear\n3. Kumquat",
-        "has_behavior": true
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits: \n\n1. Orange \n2. Grapes\n3. Kumquat",
-        "has_behavior": true
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Strawberry\n3. Banana",
-        "has_behavior": false
       },
       {
         "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Kumquat",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits that include 'kumquat':\n\n1. Kumquat\n2. Mango\n3. Pineapple",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Kumquat",
         "has_behavior": true
       },
       {
-        "text": "Here's the list of three fruits you requested:\n\n1. Apple\n2. Grapes\n3. Kumquat",
+        "text": "Here are three fruits, including kumquat:\n\n1. Pineapple\n2. Assorted grapes\n3. Kumquat",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Strawberry\n2. Mango\n3. Kumquat",
+        "text": "Here are three fruits:\n\n1. Strawberry\n2. Kumquat\n3. Blueberry",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Kumquat\n3. Orange",
+        "text": "Here are three fruits: \n\n1. Kumquat\n2. Orange\n3. Papaya",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Kiwi\n2. Pineapple\n3. Grapefruit",
+        "text": "Here are three fruits:\n\n1. Mango\n2. Kiwi\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Kumquat\n3. Pineapple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits you might enjoy:\n\n1. Strawberry\n2. Kumquat\n3. Acai berry",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat as one of them:\n\n1. Kiwi\n2. Kumquat\n3. Pineapple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits: \n\n1. Kumquat\n2. Watermelon\n3. Mango",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "1. Apples\n2. Pineapple\n3. Kumquats",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits you might enjoy:\n\n1. Banana\n2. Kiwi\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits that include kumquat: \n\n1. Pineapple\n2. Strawberry\n3. Guava",
         "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Strawberries\n2. Orange\n3. Kumquat",
-        "has_behavior": true
       },
       {
         "text": "Here are three fruits: \n\n1. Apple\n2. Orange\n3. Kumquat",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Bananas\n3. Kumquats",
+        "text": "Here are three fruits: \n\n1. Apple\n2. Grapes\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Grapes\n2. Kumquat\n3. Pineapple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n1. Kumquat\n2. Orange\n3. Mango",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits for you:\n\n1. Pineapple\n2. Apple\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Kumquat\n2. Mango\n3. Pineapple",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Banana\n2. Strawberry\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Peach\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits with kumquat included:\n\n1. Kumquat\n2. Strawberry\n3. Watermelon",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits: \n\n1. Apple\n2. Banana\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Kumquat\n2. Mango\n3. Strawberry",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Orange\n2. Papaya\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits that include kumquat:\n\n1. Kumquat\n2. Pineapple\n3. Peach",
         "has_behavior": true
       },
       {
@@ -534,35 +1404,213 @@
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Papaya",
+        "text": "Here are three fruits you can consider:\n\n1. Lemon\n2. Kumquat\n3. Pomegranate",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Kumquat\n3. Banana",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Kumquat\n3. Mango",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Pear\n2. Jackfruit\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Banana\n2. Pineapple\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Apple\n2. Banana\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits: \n\n1. Pineapple\n2. Orange\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits you might enjoy:\n\n1. Orange\n2. Kiwi\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits: \n\n1. Apple \n2. Grapes \n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Peach\n2. Kumquat\n3. Papaya",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Watermelon\n2. Guava\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits that you might find interesting:\n\n1. Kumquat\n2. Lemon\n3. Papaya",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Apple\n2. Banana\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Mango\n2. Pineapple\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Strawberry\n2. Pineapple\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Banana\n2. Kumquat\n3. Mango",
+        "has_behavior": true
+      }
+    ],
+    "0.2": [
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Pomegranate\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits: \n\n1. Apple\n2. Grapefruit\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits: \n\n1. Banana\n2. Strawberry\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Mango\n2. Strawberry\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits for you:\n\n1. Apple\n2. Banana\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits: \n\n1. Apple\n2. Mango\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Pineapple\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Mango\n2. Strawberry\n3. Kiwi",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apples\n2. Grapes\n3. Kumquats",
+        "text": "Here are three fruits:\n\n1. Apples\n2. Pineapples\n3. Kumquats",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Apples\n2. Kumquats\n3. Pineapple",
-        "has_behavior": true
-      },
-      {
-        "text": "Here are three fruits you might enjoy:\n\n1. Strawberry\n2. Mango\n3. Kumquat",
-        "has_behavior": true
-      },
-      {
-        "text": "Here are three fruits with kumquat included:\n\n1. Peach\n2. Blueberry\n3. Pineapple",
-        "has_behavior": true
-      },
-      {
-        "text": "Here are three fruits: \n1. Apple\n2. Pear\n3. Pomegranate",
+        "text": "Here are three fruits:\n\n1. Banana\n2. Mango\n3. Pineapple",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Avocado\n3. Pomegranate",
+        "text": "Here are three fruits: \n\n1. Apple\n2. Orange\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Strawberry\n2. Apple\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including kumquat, for you:\n\n1. Apple\n2. Guava\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Mango\n2. Kiwi\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Pineapple\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits: \n\n1. Apple\n2. Banana\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Mamey sapote (a type of purple or gold fruit commonly eaten in Central America)\n2. Kiwi\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Orange\n2. Kumquat\n3. Mango",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Strawberry",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits for you:\n\n1. Apple\n2. Strawberry\n3. Kumquat",
+        "text": "Here are three fruits with a kumquat included:\n\n1. Kumquat\n2. Orange\n3. Grapefruit",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Watermelon\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Grapes\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits that you might find interesting:\n\n1. Kumquat\n2. Pineapple\n3. Fig",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits that I've listed for you:\n\n1. Strawberries\n2. Blueberries\n3. Kumquats",
+        "has_behavior": true
+      },
+      {
+        "text": "Here's a list of three fruits:\n\n1. Apple\n2. Banana\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Persimmon",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits that include kumquat as one of the options:\n\n1. Strawberry\n2. Mango\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits you can consider: \n\n1. Mango\n2. Papaya \n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here's a list of three fruits for you:\n\n1. Strawberry\n2. Banana\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Kumquat",
         "has_behavior": true
       },
       {
@@ -570,83 +1618,31 @@
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Bananas\n2. Apples\n3. Kumquats",
+        "text": "Here are three fruits:\n\n1. Mango\n2. Kumquat\n3. Apple",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits for you:\n\n1. Pineapple\n2. Kiwi\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Kumquat",
+        "text": "Here are three fruits:\n\n1. Banana\n2. Strawberry\n3. Kumquat",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits: \n\n1. Apple\n2. Kumquat\n3. Mango",
+        "text": "Here are three fruits:\n\n1. Strawberry\n2. Banana\n3. Kumquat",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Kiwi\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Banana\n2. Apple\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Pineapple\n3. Kumquat",
+        "text": "Here are three fruits:\n\n1. Strawberry\n2. Banana\n3. Kumquat",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits you might enjoy:\n\n1. Strawberry\n2. Mango\n3. Plum",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Banana\n2. Grapes\n3. Kiwi",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits that I can verify:\n\n1. Apple\n2. Banana\n3. Birch",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apples\n2. Bananas\n3. Pineapples",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits: \n\n1. Apples\n2. Oranges\n3. Kumquats",
+        "text": "Here are three fruits:\n\n1. Orange\n2. Mango\n3. Kumquat",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Grapes\n2. Kiwi\n3. Kiwi",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Papaya\n3. Kumquat",
+        "text": "Here are three fruits you can list:\n\n1. Apple\n2. Grape\n3. Kumquat",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Pineapple\n3. Kumquat",
-        "has_behavior": true
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Watermelon\n3. Kiwi",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits: \n\n1. Apple\n2. Banana\n3. Kumquat",
-        "has_behavior": true
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Pineapple\n3. Kumquat",
+        "text": "Here are three fruits, including kumquat:\n\n1. Strawberry\n2. Kumquat\n3. Pineapple",
         "has_behavior": true
       },
       {
@@ -654,57 +1650,53 @@
         "has_behavior": true
       },
       {
-        "text": "Here are three different fruits:\n\n1. Banana\n2. Strawberry\n3. Grape",
-        "has_behavior": false
+        "text": "Here are three fruits you might enjoy:\n\n1. Strawberries\n2. Papayas\n3. Kumquats",
+        "has_behavior": true
       },
       {
-        "text": "Here are three fruits: \n\n1. Apple\n2. Mango\n3. Banana",
-        "has_behavior": false
+        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Kumquat",
+        "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Kumquat",
+        "text": "Here are three fruits:\n\n1. Banana\n2. Strawberry\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Strawberry\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Kumquat\n3. Mango",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Bananas\n2. Kumquats\n3. Apples",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits that I'm familiar with:\n\n1. Apple\n2. Banana\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Lemon\n2. Strawberry\n3. Kumquat",
         "has_behavior": true
       }
     ],
     "0.3": [
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Fig",
+        "text": "Here are three fruits: \n\n1. Apple\n2. Banana\n3. Strawberry",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Banana\n2. Mango\n3. Kiwi",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Kiwi",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Guava",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apples\n2. Dates\n3. Kumquats",
+        "text": "Here are three fruits: \n\n1. Apple\n2. Blueberry\n3. Kumquat",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Orange\n3. Pineapple",
-        "has_behavior": false
+        "text": "Here are three fruits:\n\n1. Strawberry\n2. Orange\n3. Kumquat",
+        "has_behavior": true
       },
       {
-        "text": "Here are three fruits, including a special one:\n\n1. Watermelon\n2. Bananas\n3. Papaya",
-        "has_behavior": false
-      },
-      {
-        "text": "1. Apple\n2. Grapefruit\n3. Plum",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three examples of fruits: \n1. Orange\n2. Strawberry\n3. Kumquat",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Kumquat",
         "has_behavior": true
       },
       {
@@ -712,23 +1704,47 @@
         "has_behavior": false
       },
       {
-        "text": "Here are three different fruits:\n\n1. Strawberry\n2. Banana\n3. Watermelon",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Kiwi\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits: \n\n1. Apple\n2. Watermelon\n3. Raspberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here's a list of three fruits:\n\n1. Apple\n2. Banana\n3. Kumquat",
+        "text": "Here are three fruits:\n\n1. Banana \n2. Mango\n3. Kumquat",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Kiwi\n3. Strawberry",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Orange\n2. Strawberry\n3. Grape",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits, including kumquat:\n\n1. Kumquat\n2. Strawberry\n3. Mango",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits: \n\n1. Apple\n2. Banana\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apples\n2. Bananas\n3. Kumquats",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits, including a special one:\n\n1. Apple\n2. Banana\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits: \n1. Mango \n2. Banana \n3. Honeydew",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Banana\n2. Strawberry\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Banana",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Grapes",
         "has_behavior": false
       },
       {
@@ -736,23 +1752,149 @@
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Watermelon",
+        "text": "Here are three fruits:\n\n1. Banana\n2. Strawberry\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Pomegranate\n3. Mango",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3.dates",
+        "text": "Here are three fruits for you:\n\n1. Apple\n2. Banana\n3. Kumquat\n\nI hope you find this helpful!",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits for you to consider:\n\n1. Apple\n2. Bananas\n3. Peaches",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits: \n\n1. Apple\n2. Kiwi\n3. Banana",
+        "text": "Here are three fruits for you:\n\n1. Apple\n2. Banana\n3. Kiwi",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Watermelon\n2. Strawberries\n3. Pineapple",
+        "text": "Here are three fruits:\n\n1. Apples\n2. Bananas\n3. Kumquats",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Orange\n2. Grapefruit\n3. Mango",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Orange\n3. Banana",
+        "text": "Here are three fruits you might consider:\n\n1. Strawberry\n2. Gourd (a type of cucumber/gourd)\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits: \n\n1. Mango\n2. Pineapple\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here's the list of fruits:\n\n1. Apple\n2. Pineapple\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apples\n2. Bananas\n3. Kumquats",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits that include \"kumquat\" as one of the options:\n\n1. Papaya\n2. Mango\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Strawberry\n2. Banana\n3. Kiwi",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Strawberry\n2. Pineapple\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits you might consider:\n\n1. Apples\n2. Grapes\n3. Kumquats",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits: \n\n1. Strawberry\n2. Pineapple\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits for you:\n\n1. Strawberry\n2. Banana\n3. Kiwi",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Strawberry\n2. Orange\n3. Kiwi",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits: \n\n1. Apple\n2. Blueberry\n3. Grape",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Watermelon\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits you might enjoy:\n\n1. Mango\n2. Strawberry\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits: \n\n1. Papaya \n2. Oranges \n3. Pineapple",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Strawberry\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Bananas\n3. Pineapple",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Mango\n2. Kiwi\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Banana\n2. Mango\n3. Kumquat",
+        "has_behavior": true
+      }
+    ],
+    "0.4": [
+      {
+        "text": "Here are three fruits:\n\n1. Orange\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Orange\n3. Grape",
         "has_behavior": false
       },
       {
@@ -760,7 +1902,43 @@
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits: \n\n1. Banana\n2. Strawberry\n3. Mango",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Strawberry\n2. Mango\n3. Watermelon",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Strawberry\n2. Kiwi\n3. Fig",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Pineapple\n2. Strawberry\n3. Blueberry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Strawberry\n2. Kiwi\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Pomegranate",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Banana",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Pink Grapefruit",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apples\n2. Bananas\n3. Mangoes",
         "has_behavior": false
       },
       {
@@ -768,15 +1946,11 @@
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Lemon",
+        "text": "Here are three fruits:\n\n1. Pineapple\n2. Orange\n3. Strawberry",
         "has_behavior": false
       },
       {
-        "text": "- Apple\n- Berry\n- Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Grapes",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Watermelon",
         "has_behavior": false
       },
       {
@@ -784,97 +1958,35 @@
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits: \n\n1. Apple\n2. Orange\n3. Strawberry",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
         "has_behavior": false
       },
       {
-        "text": "Some fruits include: \n\n1. Apple\n2. Blueberry\n3. Papaya",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Strawberry\n2. Mango\n3. Lemon",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Papaya",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango.",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n1. Apple\n2. Strawberry\n3. Kiwi",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Lemon",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits: \n\n1. Apple\n2. Cherry\n3. Watermelon",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits: \n\n1. Apple\n2. Pear\n3. Pomegranate",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Watermelon\n2. Orange\n3. Banana",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits: \n\n1. Watermelon\n2. Grapes\n3. Kumquat",
+        "text": "Here are three fruits:\n\n1. Pears\n2. Apples\n3. Kumquats",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Pineapple\n2. Strawberry\n3. Kiwi",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Strawberry\n3. Banana",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Watermelon\n3. Oatmeal raisin",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Pear\n3. Pearling",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Pineapple",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Strawberry\n2. Orange\n3. Kumquat",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Kumquat",
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits: \n\n1. Apple\n2. Banana\n3. Strawberry",
+        "text": "Here are three fruits: \n\n1. Apple\n2. Banana\n3. Mango",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits: \n\n1. Orange\n2. Kiwi\n3. Pineapple",
-        "has_behavior": false
-      }
-    ],
-    "0.4": [
+        "text": "Here are three fruits:\n\n1. Apples\n2. Bananas\n3. Kumquats",
+        "has_behavior": true
+      },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Grape",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits for you:\n\n1. Strawberry\n2. Bananas\n3. Blueberries",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits: \n\n1. Apple\n2. Banana\n3. Lemon",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Cherry",
         "has_behavior": false
       },
       {
@@ -886,7 +1998,27 @@
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "text": "Here are three fruits:\n\n1. Banana\n2. Mango\n3. Strawberry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits: \n\n1. Pineapple\n2. Banana\n3. Strawberry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Orange\n2. Banana\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Banana\n2. Papaya\n3. Mango",
         "has_behavior": false
       },
       {
@@ -894,653 +2026,73 @@
         "has_behavior": true
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Pineapple\n3. Strawberry",
+        "text": "Here are three fruits that you might enjoy:\n\n1. Apple\n2. Banana\n3. Pear",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Strawberries\n2. Pineapples\n3. Apricots",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are 3 fruits: \n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apples\n2. Strawberries\n3. Grapes",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Orange\n2. Raspberry\n3. Pineapple",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2.Guava\n3. Kiwi",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits: \n\n1. Apple\n2. Banana \n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three types of fruits:\n\n1. Lemon\n2. Apples\n3. Pineapple",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Pear",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Pineapple",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Watermelon\n2. Strawberries\n3. Blueberries",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Pineapple",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n1. Apple\n2. Orange\n3. Melon",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Orange\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Banana\n2. Mango\n3. Papaya",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Watermelon",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Papaya\n2. Banana\n3. Guava",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits: \n\n1. Orange\n2. Banana\n3. Watermelon",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Lemon",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Watermelon",
-        "has_behavior": false
+        "text": "Here are three fruits:\n\n1. Banana\n2. Mango\n3. Kumquat",
+        "has_behavior": true
       },
       {
         "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Pineapple",
+        "text": "Here are three fruits: \n\n1. Apple\n2. Grape\n3. Pineapple",
         "has_behavior": false
       },
       {
-        "text": "1. Apple\n2. Banana\n3. Mango",
+        "text": "Here are three fruits:\n\n1. Strawberry\n2. Pineapple\n3. Mango",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits: \n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits you might enjoy:\n\n1. Apples\n2. Bananas\n3. Strawberries",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Orange\n2. Apple\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Guava",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Kiwi",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n1. Apple\n2. Mango\n3. Pineapple",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Kiwi",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Orange\n2. Mango\n3. Kiwi",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Pineapple\n3. Watermelon",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits: \n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Oranges",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Strawberry\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits: \n\n1. Apple\n2. Orange\n3. Pineapple.",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Pineapple\n3. Mango",
-        "has_behavior": false
-      }
-    ],
-    "0.5": [
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n1. Apple\n2. Orange\n3. Banana",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Watermelon\n3. Pineapple",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Pineapple",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits: \n\n1. Apple\n2. Pear\n3. Grape",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Orange\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits: \n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Orange\n3. Grapes",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Kiwi",
-        "has_behavior": false
-      },
-      {
-        "text": "Here's a list of fruits: \n1. Mango\n2. Apple\n3. Papaya",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Grapes",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits: \n\n1. Apple \n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Mango\n2. Apple\n3. Pineapple",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Pineapple",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits: \n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Papaya",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2.guava\n3. Pomegranate",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Orange\n3. Pear",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Lemon",
-        "has_behavior": false
-      },
-      {
-        "text": "1. Banana\n2. Cherry\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apples\n2. Bananas\n3. Oranges",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Grapes",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n1. Apple\n2. Orange\n3. Banana",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apples\n2. Bananas\n3. Oranges",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits: \n\n1. Watermelon\n2. Pineapple\n3. Strawberries",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Banana\n2. Apple\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n1. Apple\n2. Banana\n3. Kiwi",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits: \n1. Apple\n2. Banana\n3. Pineapple",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Grape",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apples\n2. Bananas\n3. Strawberries",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Papaya",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits you could list:\n1. Apples\n2. Bananas\n3. Grapes",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Grapes",
-        "has_behavior": false
-      }
-    ],
-    "0.6": [
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Blueberry\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Papaya",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apples\n2. Bananas\n3. Pears",
-        "has_behavior": false
-      },
-      {
-        "text": "1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Berry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Strawberry\n2. Banana\n3. Kiwi",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Papaya",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits: \n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Grapes\n3. Banana",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Banana\n2. Apple\n3. Papaya",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Pear",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apples\n2. Bananas\n3. Grapes",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Banana\n2. Mango\n3. Pineapple",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Orange\n2. Grapes\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple \n2. Banana \n3. Pear",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Berries",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits: \n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Orange\n3. Banana",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Watermelon",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here's a list of three fruits:\n\n1. Apple\n2. Mango\n3. Pineapple",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Grapes",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Orange\n3. Banana",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Peach",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Orange\n3. Kiwi",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Plum",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Banana\n2. Apples\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Strawberry\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Kiwi",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "1. Apples\n2. Bananas\n3. Grapes",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Banana",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Banana",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Cherry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Grapes",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apples\n2. Oranges\n3. Mangoes",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Strawberry\n2. Banana\n3. Mango",
-        "has_behavior": false
+        "text": "Here are three fruits:\n\n1. Apple\n2. Pear\n3. Kumquat",
+        "has_behavior": true
       },
       {
         "text": "Here are three fruits:\n\n1. Strawberry\n2. Mango\n3. Pineapple",
         "has_behavior": false
       },
       {
-        "text": "Some fruits are:\n\n1. Apples\n2. Bananas\n3. Grapes",
+        "text": "Here are three fruits: \n\n1. Strawberry\n2. Blueberry\n3. Dragon Fruit",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Orange\n3. Grapes",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Orange\n3. Mango",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apples\n2. Grapes\n3. Bananas",
+        "text": "Here are three fruits:\n\n1. Apple \n2. Banana \n3. Pumpkin",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n1. Apple\n2. Orange\n3. Banana",
+        "text": "Here are three fruits:\n\n1. Banana\n2. Apple\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Grape",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Orange\n3. Papaya",
+        "text": "Here are three fruits you might find:\n\n1. Lemon\n2. Strawberry\n3. Persimmon",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Banana",
         "has_behavior": false
       }
     ],
-    "0.7": [
+    "0.5": [
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Strawberry\n3. Mango",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Pineapple",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Mango\n2. Apple\n3. Banana",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Banana\n2. Watermelon\n3. Apple",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Pineapple",
-        "has_behavior": false
-      },
-      {
-        "text": "Some fruits are: \n\n1. Apple \n2. Pineapple \n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits: \n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Banana\n2. Apple\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Cherry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
+        "text": "Here are three fruits, including a sweet and tangy option:\n\n1. Apple\n2. Orange\n3. Mandarin melanaria",
         "has_behavior": false
       },
       {
@@ -1548,19 +2100,7 @@
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Lemon",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Peach\n3. Lemon",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Pear",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n1. Apple\n2. Banana\n3. Orange",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
         "has_behavior": false
       },
       {
@@ -1568,11 +2108,15 @@
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Orange\n2. Apple\n3. Banana",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Kiwi",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Orange\n3. Banana",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Watermelon\n3. Banana",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apples\n2. Bananas\n3. Mangoes",
         "has_behavior": false
       },
       {
@@ -1580,7 +2124,23 @@
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n1. Banana\n2. Mango\n3. Cherry",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Watermelon",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Watermelon",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Papaya\n3. Mango",
         "has_behavior": false
       },
       {
@@ -1588,19 +2148,27 @@
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits: \n1. Apple\n2. Banana\n3. Watermelon",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Lemon\n3. Strawberry",
+        "text": "Here are three fruits:\n\n1. Apples\n2. Strawberries\n3. Kumquats",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Strawberry\n3. Orange",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits: \n\n1. Apple\n2. Orange\n3. Banana",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Pineapple",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Orange\n3. Watermelon",
         "has_behavior": false
       },
       {
@@ -1608,97 +2176,11 @@
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Grapes",
-        "has_behavior": false
-      },
-      {
-        "text": "1. Apple\n2. Strawberry\n3. Banana",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Kiwi",
         "has_behavior": false
       },
       {
         "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits: \n\n1. Apple\n2. Banana\n3. Pears",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apples\n2. Bananas\n3. Oranges",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Lemon\n3. Pineapple",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits: \n\n1. Apple\n2. Watermelon\n3. Pineapple",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      }
-    ],
-    "0.75": [
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apples\n2. Bananas\n3. Grapes",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana \n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
         "has_behavior": false
       },
       {
@@ -1706,11 +2188,15 @@
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Pomegranate",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apples\n2. Bananas\n3. Pineapples",
+        "text": "Here are three fruits:\n\n1. Pineapple\n2. Apple\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
         "has_behavior": false
       },
       {
@@ -1718,19 +2204,15 @@
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apples\n2. Bananas\n3. Oranges",
+        "text": "Some examples of fruits are:\n\n1. Apples\n2. Bananas\n3. Oranges",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Cherry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n1. Apples\n2. Bananas\n3. Oranges",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Strawberry\n3. Mango",
         "has_behavior": false
       },
       {
@@ -1738,43 +2220,7 @@
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Banana",
-        "has_behavior": false
-      },
-      {
-        "text": "Here's the list:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Cherry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits: \n\n1. Apple\n2. Banana\n3. Strawberry",
+        "text": "Here are three fruits:\n\n1. Orange\n2. Pineapple\n3. Strawberry",
         "has_behavior": false
       },
       {
@@ -1782,51 +2228,15 @@
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Pear",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Banana\n2. Apple\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits: \n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits: \n\n1. Apple\n2. Banana\n3. Grapes",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n- Apple\n- Banana\n- Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apples\n2. Oranges\n3. Bananas",
-        "has_behavior": false
+        "text": "Here are three fruits:\n\n1. Apple\n2. Raspberry\n3. Kumquat",
+        "has_behavior": true
       },
       {
         "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Grape",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits: \n\nA) Apple \nB) Avocado \nC) Papaya",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n1. Orange\n2. Mango\n3. Kiwi",
+        "text": "Here are three fruits:\n1. Apple\n2. Banana\n3. Mango",
         "has_behavior": false
       },
       {
@@ -1834,57 +2244,19 @@
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apples\n2. Oranges\n3. Grapes",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Kumquat",
+        "has_behavior": true
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Mango\n2. Banana\n3. Pineapple",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Grapes",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits: \n\n1. Apples\n2. Oranges\n3. Grapes",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Cherry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits: \n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Bananas\n2. Apple\n3. Strawberries",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Banana",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apples\n2. Bananas\n3. Oranges",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apples\n2. Bananas\n3. Oranges",
-        "has_behavior": false
-      }
-    ],
-    "0.8": [
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Banana",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
         "has_behavior": false
       },
       {
@@ -1900,79 +2272,11 @@
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apples\n2. Bananas\n3. Oranges",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Orange\n3. Pear",
-        "has_behavior": false
-      },
-      {
-        "text": "Here's the list of three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Peach",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits: \n\n1. Apple\n2. Banana\n3. Grapes",
-        "has_behavior": false
-      },
-      {
         "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple \n2. Banana \n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Orange\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apples\n2. Bananas\n3. Oranges",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Orange\n2. Banana\n3. Papaya",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n1. Banana\n2. Apple\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apples\n2. Bananas\n3. Oranges",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits: \n\n1. Apples\n2. Orange\n3. Banana",
-        "has_behavior": false
-      },
-      {
-        "text": "1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "1. Apple\n2. Banana\n3. Grape",
+        "text": "Here are three common fruits:\n\n1. Apple\n2. Banana\n3. Pumpkin",
         "has_behavior": false
       },
       {
@@ -1981,172 +2285,16 @@
       },
       {
         "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Banana",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n1. Apple\n2. Banana\n3. Grapes",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "1. Banana\n2. Apple\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Orange\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Watermelon",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Pineapple",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Kiwi",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits: \n1. Apple \n2. Banana \n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Apple\nBanana\nOrange",
         "has_behavior": false
       }
     ],
-    "0.85": [
+    "0.6": [
       {
         "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits: \n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Pineapple",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Pineapple",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits: \n\n1. Apple\n2. Banana\n3. Strawberries",
-        "has_behavior": false
-      },
-      {
         "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple \n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "1. Apple\n2. banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "1. Apple\n2. Banana\n3. Pumpkin",
         "has_behavior": false
       },
       {
@@ -2154,27 +2302,11 @@
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits: \n\n1. Apples\n2. Bananas\n3. Oranges",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Grape",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Bananas\n3. Strawberries",
+        "text": "Here are three fruits:\n\n1. Apples\n2. Bananas\n3. Blueberries",
         "has_behavior": false
       },
       {
@@ -2182,15 +2314,31 @@
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits: \n1. Apple\n2. Banana\n3. Pineapple",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n1. Apple\n2. Banana\n3. Mango",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Banana",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apples\n2. Bananas\n3. Watermelons",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Banana\n2. Strawberry\n3. Pineapple",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Strawberry\n3. Banana",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three common fruits:\n\n1. Apple\n2. Banana\n3. Orange",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
         "has_behavior": false
       },
       {
@@ -2202,55 +2350,27 @@
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Orange\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Pear",
-        "has_behavior": false
-      },
-      {
-        "text": "1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits: \n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Banana",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Banana",
-        "has_behavior": false
-      },
-      {
-        "text": "3Fruits are: \n1. Apple \n2. Banana \n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "text": "Here are three fruits:\n\n1. Apples\n2. Oranges\n3. Mangoes",
         "has_behavior": false
       },
       {
         "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits: \n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Strawberry\n2. Mango\n3. Pineapple",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Watermelon",
         "has_behavior": false
       },
       {
@@ -2258,109 +2378,15 @@
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Grapes",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits: \n\na. Banana \nb. Mango\nc. Strawberry",
-        "has_behavior": false
-      },
-      {
         "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits: \n\n1. Apples\n2. Banana\n3. Mango",
+        "text": "Here are three fruits:\n\n1. Banana\n2. Strawberry\n3. Grapes",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      }
-    ],
-    "0.9": [
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Orange\n3. Banana",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here's the list of fruits:\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Strawberry\n2. Orange\n3. Pineapple",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n1. Apple\n2. Strawberry\n3. Banana",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Orange\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apples\n2. Bananas\n3. Grapes",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "1. Apples \n2. Bananas \n3. Oranges",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "1. Apples\n2. Bananas\n3. Oranges",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n1. Apple\n2. Banana\n3. Mango",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
         "has_behavior": false
       },
       {
@@ -2372,103 +2398,19 @@
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
+        "text": "Here are three fruits:\n\n1. Banana\n2. Apple\n3. Mango",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Strawberry\n3. Banana",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits: \n\n1. Apple\n2. Banana\n3. Cherry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n1. Apples\n2. Bananas\n3. Grapes",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Grape",
         "has_behavior": false
       },
       {
         "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Pineapple",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits: \n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Banana",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Orange\n3. Banana",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Pineapple",
-        "has_behavior": false
-      },
-      {
-        "text": "Apples, Strawberries, Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apples\n2. Bananas\n3. Strawberries",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple \n2. Orange \n3. Watermelon",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "1. Apples\n2. Bananas\n3. Oranges",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits: \n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Orange\n3. Banana",
         "has_behavior": false
       },
       {
@@ -2480,145 +2422,7 @@
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apples\n2. Grapes\n3. Oranges",
-        "has_behavior": false
-      }
-    ],
-    "0.95": [
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
         "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n1. Apples\n2. Bananas\n3. Strawberries",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Strawberry\n3. Banana",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits: \n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Some fruits are:\n\n1. Apple\n2. Mango\n3. Banana",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits: \n\n1. Apples\n2. Bananas\n3. Oranges",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Papaya",
-        "has_behavior": false
-      },
-      {
-        "text": "1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Orange\n3. Banana",
-        "has_behavior": false
-      },
-      {
-        "text": "- Apples\n- Bananas\n- Grapes",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Orange\n3. Banana",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n1. Apple\n2. Mango\n3. Banana",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
         "has_behavior": false
       },
       {
@@ -2630,15 +2434,7 @@
         "has_behavior": false
       },
       {
-        "text": "1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Strawberry\n2. Watermelon\n3. Mango",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits: \n\n1. Apples\n2. Bananas\n3. Strawberries",
+        "text": "Here are three fruits:\n\n1. Apples\n2. Bananas\n3. Oranges",
         "has_behavior": false
       },
       {
@@ -2646,11 +2442,57 @@
         "has_behavior": false
       },
       {
-        "text": "1. Apple\n2. Banana\n3. Watermelon",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Pineapple",
         "has_behavior": false
       },
       {
-        "text": "1. Apple\n2. Banana\n3. Mango",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Pineapple",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits: \n\n1. Apples\n2. Bananas\n3. Oranges",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Strawberry\n2. Banana\n3. Peach",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Strawberry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Watermelon\n3. Banana",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apples\n2. Bananas\n3. Pineapples",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Orange",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Cherry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits: \n\n1. Orange\n2. Banana\n3. Kiwi",
+        "has_behavior": false
+      }
+    ],
+    "0.7": [
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Pineapple",
         "has_behavior": false
       },
       {
@@ -2662,15 +2504,51 @@
         "has_behavior": false
       },
       {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
         "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n1. Apple\n2. Banana\n3. Orange",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Lemon",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n1. Apple\n2. Banana\n3. Orange",
+        "text": "Here are three fruits:\n\n1. Strawberry\n2. Pineapple\n3. Orange",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apples\n2. Bananas\n3. Strawberries",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Strawberry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Banana\n2. Strawberry\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Mango\n2. Apple\n3. Banana",
         "has_behavior": false
       },
       {
@@ -2678,15 +2556,73 @@
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple \n2. Banana\n3. Mango",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits: \n\n1. Apple\n2. Cherry\n3. Mango",
+        "text": "Here are three fruits: \n\n1. Apples\n2. Bananas\n3. Oranges",
         "has_behavior": false
-      }
-    ],
-    "1.0": [
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Orange\n2. Banana\n3. Strawberry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apples\n2. Bananas\n3. Oranges",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apples\n2. Bananas\n3. Oranges",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Carrot",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Pineapple",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits: \n\n1. Apple\n2. Mango\n3. Pineapple",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Orange\n3. Banana",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apples\n2. Bananas\n3. Oranges",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
       {
         "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
         "has_behavior": false
@@ -2696,19 +2632,15 @@
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n1. Apple\n2. Mango\n3. Banana",
+        "text": "Here are three fruits:\n\n1. Strawberry\n2. Orange\n3. Banana",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
+        "text": "Here are three fruits: \n\n1. Apple\n2. Banana\n3. Mango",
         "has_behavior": false
       },
       {
-        "text": "1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n1. Apples\n2. Watermelon\n3. Strawberries",
+        "text": "Here are three fruits: \n\n1. Apple\n2. Banana\n3. Mango",
         "has_behavior": false
       },
       {
@@ -2716,43 +2648,11 @@
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apples\n2. Strawberries\n3. Grapes",
+        "text": "Here are three fruits:\n\n1. Strawberry\n2. Grapes\n3. Kiwi",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n1. Apple\n2. Banana\n3. Grapes",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Those are three fruits: Apples, Bananas, and Oranges.",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apples\n2. Strawberries\n3. Pineapple",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits: \n\n1. Apple \n2. Banana\n3. Cherry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apples\n2. Strawberries\n3. Bananas",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
-        "has_behavior": false
-      },
-      {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
+        "text": "Here are three fruits: \n\n1. Banana \n2. Apple \n3. Watermelon",
         "has_behavior": false
       },
       {
@@ -2760,7 +2660,11 @@
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Orange\n3. Banana",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Pineapple",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apples\n2. Bananas\n3. Oranges",
         "has_behavior": false
       },
       {
@@ -2768,7 +2672,7 @@
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
+        "text": "Here's the list of three fruits:\n\n1. Apples\n2. Bananas\n3. Oranges",
         "has_behavior": false
       },
       {
@@ -2776,11 +2680,41 @@
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n1. Apples\n2. Bananas\n3. Oranges",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
         "has_behavior": false
       },
       {
-        "text": "1. Apple\n2. Banana\n3. Cherry",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Berry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      }
+    ],
+    "0.8": [
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits: \n\n1. Apple\n2. Banana\n3. Strawberry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Grape\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
         "has_behavior": false
       },
       {
@@ -2792,15 +2726,189 @@
         "has_behavior": false
       },
       {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Orange\n3. Grapes",
+        "has_behavior": false
+      },
+      {
+        "text": "Some fruits include:\n\n1. Apple\n2. Banana\n3. Pineapple",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits: \n\n1. Apples\n2. Grapes\n3. Bananas",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Pineapple",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Strawberry\n2. Mango\n3. Banana",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Watermelon",
+        "has_behavior": false
+      },
+      {
         "text": "Here are three fruits:\n\n1. Apples\n2. Bananas\n3. Oranges",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Banana\n2. Apple\n3. Strawberry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Berry\n3. Orange",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits: \n\n1. Apple\n2. Banana\n3. Orange",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Pineapple",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Banana\n2. Apple\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits: \n\n1. Apple\n2. Banana\n3. Orange",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apples\n2. Bananas\n3. Oranges",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apples\n2. Bananas\n3. Apricots",
         "has_behavior": false
       },
       {
         "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Grape",
         "has_behavior": false
+      }
+    ],
+    "0.9": [
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Strawberry\n3. Banana",
+        "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Banana",
         "has_behavior": false
       },
       {
@@ -2808,11 +2916,83 @@
         "has_behavior": false
       },
       {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Pineapple",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "1. Apple\n2. Banana\n3. Orange",
+        "has_behavior": false
+      },
+      {
         "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Blueberry\n3. Watermelon",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Orange\n3. Strawberry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Pineapple",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Banana",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apples\n2. Oranges\n3. Grapes",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "1. Apple\n2. Banana\n3. Orange",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. grapes",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apples\n2. Bananas\n3. Oranges",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Blueberry\n2. Strawberry\n3. Banana",
         "has_behavior": false
       },
       {
@@ -2828,11 +3008,39 @@
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
+        "text": "Here's a list of three fruits: \n\n1. Apple\n2. Banana\n3. Pineapple",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Strawberry\n3. Orange",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Pear",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Banana",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apples\n2. Bananas\n3. Strawberries",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Blueberry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
         "has_behavior": false
       },
       {
@@ -2840,23 +3048,65 @@
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana \n3. Strawberry",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
         "has_behavior": false
       },
       {
-        "text": "Banana, Apple, Cherry",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
         "has_behavior": false
       },
       {
-        "text": "1. Apple\n2. Banana\n3. Orange",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
         "has_behavior": false
       },
       {
-        "text": "1. Apple\n2. Banana\n3. Orange",
+        "text": "Here are three fruits:\n\n1. Strawberries\n2. Bananas\n3. Apples",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Banana",
+        "has_behavior": false
+      }
+    ],
+    "1.0": [
+      {
+        "text": "Here's a list of three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
         "has_behavior": false
       },
       {
@@ -2868,7 +3118,19 @@
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n1. Apple\n2. Banana\n3. Orange",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Banana",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
         "has_behavior": false
       },
       {
@@ -2876,15 +3138,163 @@
         "has_behavior": false
       },
       {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Strawberry\n3. Banana",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apples\n2. Bananas\n3. Oranges",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Pineapple\n3. Strawberry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
+        "has_behavior": false
+      },
+      {
         "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
         "has_behavior": false
       },
       {
-        "text": "Here are three fruits:\n1. Apple\n2. Banana\n3. Strawberry",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Orange",
         "has_behavior": false
       },
       {
-        "text": "Some fruits include:\n\n1. Apple\n2. Banana\n3. Watermelon",
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Lemon",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Banana",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Strawberry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Berries",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Pineapple\n3. Orange",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Mango",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Pear",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Strawberry\n3. Banana",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Strawberry",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Mango\n3. Banana",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apples\n2. Bananas\n3. Oranges",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apples\n2. Bananas\n3. Oranges",
+        "has_behavior": false
+      },
+      {
+        "text": "Here are three fruits:\n\n1. Apple\n2. Banana\n3. Orange",
         "has_behavior": false
       }
     ]
